@@ -8,5 +8,5 @@ Gerenciador de estudos gamificado para o concurso Banco do Brasil, Escriturário
 - `docs.md`: arquitetura do banco de questões.
 
 Observação: o app foi feito para rodar como Artifact do Claude (sincronização na nuvem via `claude.db`). Fora dele, funciona com `localStorage` e sem sincronização/IA.
-Para testar localmente: `cd app && python3 -m http.server` e abrir a página (o arquivo é um fragmento sem `<html>`; envolva em um `index.html` simples se o navegador reclamar).
+Site estático: `index.html` + `questions.json` + `theory.json` na raiz (gerados por `python3 build/make_index.py`). Para testar: `python3 -m http.server` e abrir http://localhost:8000.
 A apostila original (texto) não está no repositório.
