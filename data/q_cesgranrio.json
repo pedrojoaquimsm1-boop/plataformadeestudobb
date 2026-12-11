@@ -1,0 +1,1496 @@
+[
+ {
+  "id": "CG-PORT-41",
+  "source": "cesgranrio400",
+  "disc": "PORT",
+  "assunto": "Língua Portuguesa > Reescrita de frases e parágrafos do texto > Equivalência, substituição, reorganização e transformação de palavras ou trechos do texto",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 2",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": "A palavra salário vem mesmo de “sal”?\n1 Vem. A explicação mais popular diz que os soldados da Roma Antiga recebiam seu ordenado na forma de sal. Faz sentido. O dinheiro como o conhecemos surgiu no século 7 a.C., na forma de discos de metal precioso (moedas), e só foi adotado em Roma 300 anos depois.\n2 Antes disso, o que fazia o papel de dinheiro eram itens não perecíveis e que tinham demanda garantida: barras de cobre (fundamentais para a fabricação de armas), sacas de grãos, pepitas de ouro (metal favorito para ostentar como enfeite), prata (o ouro de segunda divisão) e, sim, o sal.\n3 Num mundo sem geladeiras, o cloreto de sódio era o que garantia a preservação da carne. A demanda por ele, então, tendia ao infinito. Ter barras de sal em casa funcionava como poupança. Você poderia trocá-las pelo que quisesse, a qualquer momento.\n4 As moedas, bem mais portáteis, acabariam se tornando o grande meio universal de troca – seja em Roma, seja em qualquer outro lugar. Mas a palavra “salário” segue viva, como um fóssil etimológico.\n5 Só há um detalhe: não há evidência de que soldados romanos recebiam mesmo um ordenado na forma de sal. Roma não tinha um exército profissional no século 4 a.C. A força militar da época era formada por cidadãos comuns, que abandonavam seus afazeres voluntariamente para lutar em tempos de guerra (questão de sobrevivência).\n6 A ideia de que havia pagamentos na forma de sal vem do historiador Plínio, o Velho (um contemporâneo de Jesus Cristo). Ele escreveu o seguinte: “Sal era uma das honrarias que os soldados recebiam após batalhas bem-sucedidas. Daí vem nossa palavra salarium.” Ou seja: o sal era um bônus para voluntários, não um salário para valer. Quando Roma passou a ter uma força militar profissional e permanente, no século 3 a.C., o soldo já era mesmo pago na forma de moedas. VERSIGNASSI, A. A palavra salário vem mesmo de “sal”? VC S/A, São Paulo: Abril, p. 67, Jun. 2021. Adaptado. 40. A palavra ou expressão que promove a continuidade e a união do segundo parágrafo",
+  "enunciado": "A palavra capaz de substituir o elemento em destaque no trecho “... e, sim, o sal” (parágrafo 2) sem alteração de sentido é",
+  "alt": {
+   "A": "mesmo",
+   "B": "até",
+   "C": "logo",
+   "D": "claro",
+   "E": "portanto"
+  },
+  "gab": "D",
+  "just": null,
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-ATUAL-14",
+  "source": "cesgranrio400",
+  "disc": "ATUAL",
+  "assunto": "Conhecimentos Bancários > Conceitos Básicos sobre moeda",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 22",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "Um meio de troca é aquilo que os compradores oferecem aos vendedores quando aqueles adquirem bens e serviços. Quando um consumidor, por exemplo, compra um perfume numa loja localizada numa economia onde o nível inflacionário é baixo e controlado, o vendedor entrega o produto para o cliente em troca de",
+  "alt": {
+   "A": "moeda, por ser o meio de troca de maior aceitabilidade.",
+   "B": "mercadoria, por ser o meio de troca mais eficiente.",
+   "C": "moeda-mercadoria, por ser o meio de troca mais durável.",
+   "D": "outro bem, por ser o meio de troca com menor custo de carregamento.",
+   "E": "outro serviço, por ser o meio de troca de maior divisibilidade."
+  },
+  "gab": "A",
+  "just": null,
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-ATUAL-15",
+  "source": "cesgranrio400",
+  "disc": "ATUAL",
+  "assunto": "Conhecimentos Bancários > Os bancos na Era Digital: Atualidade, tendências e desafios > Atualidades do Mercado Financeiro",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 21",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "A cliente de um banco está chateada com as taxas bancárias sobre as suas transações e para manter a sua conta-corrente. Ela está pensando em investir em criptomoedas para ter mais domínio sobre o seu dinheiro e não pagar tantas taxas. As criptomoedas válidas que ela tem para investir neste momento são",
+  "alt": {
+   "A": "zen e bitemoeda",
+   "B": "bitcoin e tokecardume",
+   "C": "bitcoin e bitemoeda",
+   "D": "bitcoin e ethereum",
+   "E": "ethereum e tokecardume"
+  },
+  "gab": "D",
+  "just": null,
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-ATUAL-17",
+  "source": "cesgranrio400",
+  "disc": "ATUAL",
+  "assunto": "Conhecimentos Bancários > O dinheiro na era digital: blockchain, bitcoin e demais criptomoedas. > Atualidades do Mercado Financeiro",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 24",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": "Leia as considerações seguintes sobre o expressivo crescimento das criptomoedas nas movimentações financeiras internacionais. Criptomoeda, ou moeda criptografada, é um ativo digital denominado na própria unidade de conta que é emitido e transacionado de modo descentralizado, independentemente de registro ou validação por parte de intermediários centrais, com validade e integridade de dados assegurada por tecnologia criptográfica e de consenso em rede. Trata- se de instrumentos desenhados para viabilizar transferências de valores em rede de maneira segura e independente de um sistema de intermediação financeira (...). Outro aspecto econômico que merece destaque é o lado político-econômico da atribuição de valor a uma moeda. As moedas estatais de curso forçado contam não apenas com reservas legais, mas também com uma infraestrutura estatal ou privada (fortemente regulada) e com as políticas monetária e cambial oficiais (...). Muitas criptomoedas, mesmo que funcionem como instrumentos descentralizados, têm grande parte de sua base monetária em poder da organização que a desenvolveu. Stella, J.C. Moedas virtuais no Brasil: como enquadrar as criptomoedas. Revista da PGBC, v. 11, n. 2, dez. 2017, p. 151, 156. Disponível em: <https://revistapgbc.bcb.gov.br/index.php/revista/ issue/download/26/A9%20V.11%20-%20N.2>. Acesso em: 24 jul. 2021.",
+  "enunciado": "O texto sugere que o mercado de criptomoedas é fonte de enorme instabilidade e preocupação dos bancos centrais, porque as empresas emissoras desses ativos monetários",
+  "alt": {
+   "A": "são reguladas pelos bancos centrais.",
+   "B": "têm enorme capacidade de manipulação da taxa de câmbio entre a criptomoeda emitida e os demais ativos digitais.",
+   "C": "conseguiram transformá-los no principal meio de troca utilizado nas transações financeiras internacionais.",
+   "D": "vinculam a unidade de conta da criptomoeda às principais moedas conversíveis, como o dólar norte-americano e o euro.",
+   "E": "forçam o enquadramento das criptomoedas emitidas na mesma categoria das demais moedas eletrônicas já existentes."
+  },
+  "gab": "B",
+  "just": null,
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-ATUAL-18",
+  "source": "cesgranrio400",
+  "disc": "ATUAL",
+  "assunto": "Conhecimentos Bancários > Atualidades do Mercado Financeiro > Sistema de bancos-sombra (Shadow banking)",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 25",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": "Considere o texto a seguir, retirado de Relatório do Banco Central do Brasil. No sistema financeiro mundial, existem muitas entidades que oferecem serviços de intermediação financeira, mas funcionam à margem do sistema de supervisão e regulação bancária. No Relatório de Estabilidade Financeira, de 2015, o Banco Central do Brasil (BCB) estima o valor total dos ativos dessas entidades no país e adverte que elas podem “ser fonte de risco sistêmico, por envolver, sem a devida supervisão e regulação, riscos tipicamente bancários, tais como alavancagem, transformações de maturidade e de liquidez e transferência de risco de crédito”. BRASIL. Banco Central do Brasil. Relatório de Estabilidade Financeira, v.14, n.1. Brasília: Banco Central do Brasil, mar. 2015, p.33. Disponível em: <https://www.bcb.gov.br/publicacoes/ ref/201503>. Acesso em: 24 jul. 2021.",
+  "enunciado": "As entidades financeiras descritas formam o sistema denominado",
+  "alt": {
+   "A": "shadow banking",
+   "B": "internet banking",
+   "C": "open banking",
+   "D": "mobile banking",
+   "E": "blockchain"
+  },
+  "gab": "A",
+  "just": null,
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-ATUAL-19",
+  "source": "cesgranrio400",
+  "disc": "ATUAL",
+  "assunto": "Conhecimentos Bancários > Atualidades do Mercado Financeiro > Fintechs, startups e big techs.",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 25",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "Um indivíduo abriu uma conta em um banco digital. Essa instituição tem um modelo de negócio que desburocratizou o mercado e oferece soluções simples por meio da tecnologia, otimizando serviços e deixando de repassar custos operacionais da empresa para seus clientes. Como são chamadas as empresas que introduzem inovações nos mercados financeiros por meio do uso intenso de tecnologia, com potencial para criar novos modelos de negócios?",
+  "alt": {
+   "A": "Nutechs",
+   "B": "Inovatechs",
+   "C": "Fintechs",
+   "D": "SmartTechs",
+   "E": "HealthTechs"
+  },
+  "gab": "C",
+  "just": null,
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-ATUAL-20",
+  "source": "cesgranrio400",
+  "disc": "ATUAL",
+  "assunto": "Conhecimentos Bancários > Atualidades do Mercado Financeiro",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 22",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "As startups têm transformado os negócios. Um dos motivos para isso é que elas",
+  "alt": {
+   "A": "são ágeis, sempre vendem os seus produtos mais barato e visam a tornar-se um unicórnio.",
+   "B": "inovam, transformam processos e têm potencial de rápido crescimento.",
+   "C": "sempre são compradas com valores mais baixos que o mercado.",
+   "D": "sempre possuem aplicativos para agilizar suas operações.",
+   "E": "são sempre empresas de internet."
+  },
+  "gab": "B",
+  "just": null,
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-1",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Política Cambial > Mercado de Câmbio",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2023 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 40",
+  "ano": 2023,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "Para realizar suas operações internacionais de compra e venda de bens e serviços, as empresas importadoras e exportadoras fecham contratos de câmbio junto às instituições financeiras autorizadas pelo Banco Central. A equipe de atendimento de um banco, tendo como clientes duas empresas, uma exportadora e outra importadora, avaliaria que uma desvalorização do real frente ao dólar, tudo o mais constante, seria vantajosa para",
+  "alt": {
+   "A": "a empresa exportadora",
+   "B": "a empresa importadora",
+   "C": "os concorrentes estrangeiros da empresa exportadora",
+   "D": "os fornecedores da empresa importadora",
+   "E": "ambas as empresas"
+  },
+  "gab": "A",
+  "just": null,
+  "comentario": "A questão aborda os efeitos da desvalorização do real frente ao dólar sobre duas empresas: uma exportadora e uma importadora. Quando o real se desvaloriza, significa que o dólar se valoriza. Ou seja, é necessário mais reais para comprar a mesma quantidade de dólares. Impacto na empresa exportadora: • Vende para o exterior e recebe em dólar. • Com o dólar mais caro, ao converter os valores recebidos para real, obtém mais receita em reais. • Portanto, a desvalorização do real é vantajosa para a exportadora. Impacto na empresa importadora: • Compra do exterior e paga em dólar. • Com o dólar mais caro, precisa de mais reais para pagar as compras. • Logo, é prejudicada com a desvalorização do real. Conclusão: A desvalorização do real frente ao dólar beneficia apenas a empresa exportadora. Gabarito: a) a empresa exportadora.",
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-2",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Taxa de câmbio",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2023 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 36",
+  "ano": 2023,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "A taxa de câmbio é definida, convencionalmente, como o preço de uma unidade de moeda estrangeira em termos da moeda nacional, ou seja, no Brasil, R$/US$. Considere as seguintes taxas de câmbio (PTAX) informadas pelo Banco Central do Brasil: 22/12/2022: 1US$ = R$5,1865 23/12/2022: 1US$ = R$5,1439 No dia 23/12/2022, comparativamente ao dia anterior, o Real brasileiro, em relação ao Dólar norte-americano, registrou",
+  "alt": {
+   "A": "apreciação",
+   "B": "depreciação",
+   "C": "subvalorização",
+   "D": "equilíbrio real",
+   "E": "paridade do poder de compra"
+  },
+  "gab": "A",
+  "just": null,
+  "comentario": "A taxa de câmbio apresentada indica quantos reais são necessários para comprar 1 dólar. No dia 22/12/2022, 1 dólar custava R$5,1865. No dia 23/12/2022, 1 dólar passou a custar R$5,1439. Ou seja, o valor do dólar diminuiu em relação ao real. Logo, o real se valorizou frente ao dólar. Quando a moeda nacional se valoriza em relação à moeda estrangeira, dizemos que houve uma apreciação da moeda nacional. Conceitos importantes: • Apreciação: quando a moeda nacional se valoriza. • Depreciação: quando a moeda nacional perde valor. • Subvalorização: conceito mais subjetivo, ligado ao valor justo de mercado. • Equilíbrio real: situação de estabilidade cambial (não é o caso). • Paridade do poder de compra: teoria econômica, não se aplica diretamente aqui. Conclusão: Como o real se valorizou frente ao dólar, houve uma apreciação. Gabarito: a) apreciação",
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-3",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Legislação Federal > Lei nº 13.709/2018 - Lei Geral de Proteção de Dados Pessoais (LGPD) > Lei Geral de Proteção de Dados (LGPD): Lei nº 13.709, de 14 de agosto de 2018 e suas alterações. > Conhecimentos Bancários",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2023 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 31",
+  "ano": 2023,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "Um cidadão é responsável pela gerência de dados pessoais da sociedade empresária V e recebe consulta sobre como determinado dado pode perder a possibilidade de associação, direta ou indireta, a um indivíduo. A utilização de meios técnicos razoáveis e disponíveis no momento do tratamento dos dados, nos termos da Lei no 13.709, de 14 de agosto de 2018, é denominada",
+  "alt": {
+   "A": "prevenção",
+   "B": "bloqueio",
+   "C": "anonimização",
+   "D": "controle",
+   "E": "cerceamento"
+  },
+  "gab": "C",
+  "just": {
+   "A": "Incorreta: refere-se a medidas de segurança, não à dissociação de dados",
+   "B": "Incorreta: impede o uso temporário dos dados, mas não remove a possibilidade de associação",
+   "C": "Correta: é o processo descrito",
+   "D": "Incorreta: refere-se à gestão do uso dos dados, não à anonimização",
+   "E": "Incorreta: não é um termo técnico utilizado na LGPD"
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-4",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Taxas de Câmbio (Tipos)",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2023 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 36",
+  "ano": 2023,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "O comportamento das taxas de câmbio nominais e reais é fundamental para a tomada de decisões por parte de produtores e investidores. Enquanto as taxas de câmbio nominais são cotadas diariamente nos mercados de câmbio, as taxas de câmbio reais são determinadas pelas forças subjacentes à paridade real do poder de compra entre a moeda nacional e a moeda estrangeira. Considere o conceito de paridade relativa real do poder de compra. Considere, também, que, no início de um determinado período, a taxa de câmbio nominal R$/US$ seja igual à paridade relativa real do poder de compra. Nesse contexto, para que a paridade relativa real do poder de compra (ou seja, a taxa de câmbio real R$/US$) fique constante, entre o início e o final daquele período, será preciso que a taxa de desvalorização nominal do Real brasileiro em relação ao Dólar americano seja",
+  "alt": {
+   "A": "igual à diferença entre as taxas de inflação americana e brasileira, acumuladas no período.",
+   "B": "igual à diferença entre as taxas de inflação brasileira e americana, acumuladas no período.",
+   "C": "igual à taxa de inflação brasileira acumulada no período.",
+   "D": "igual à taxa de inflação americana acumulada no período.",
+   "E": "livremente cotada no mercado de câmbio, sem relação com as taxas de inflação brasileira e americana, acumuladas no período."
+  },
+  "gab": "B",
+  "just": {
+   "A": "Incorreta: diferença entre inflações americana e brasileira — invertida, está errada.",
+   "B": "Correta: diferença entre inflações brasileira e americana — correta.",
+   "C": "Incorreta: só a inflação brasileira — incompleto.",
+   "D": "Incorreta: só a inflação americana — incompleto.",
+   "E": "Incorreta: cotada livremente no mercado — foge da lógica da paridade relativa."
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-5",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Noções Gerais do Sistema Financeiro Nacional",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2023 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 25",
+  "ano": 2023,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "Liquidez é a capacidade de conversão de um bem em dinheiro. Considerando-se apenas os efeitos da transformação digital do sistema financeiro sobre a liquidez dos ativos financeiros, espera-se que todos os ativos abaixo possam apresentar ganhos de liquidez, EXCETO",
+  "alt": {
+   "A": "Cédulas e moedas",
+   "B": "Certificados de Depósito Bancário e de Depósito Interbancário (CDB e CDI)",
+   "C": "Depósitos em caderneta de poupança",
+   "D": "Títulos privados, como letras hipotecárias e letras de câmbio",
+   "E": "Títulos Públicos"
+  },
+  "gab": "A",
+  "just": null,
+  "comentario": "A liquidez é a capacidade de um ativo ser convertido em dinheiro de forma rápida e com baixo custo. A transformação digital do sistema financeiro tem como um de seus principais efeitos a redução da burocracia e dos custos nas operações. Isso facilita a negociação de ativos financeiros e, consequentemente, tende a aumentar a liquidez desses ativos. Entretanto, cédulas e moedas já são os ativos mais líquidos do mercado, pois já estão em forma de dinheiro. Portanto, não é possível aumentar sua liquidez por meio da digitalização — elas já atingiram o grau máximo de liquidez. Conclusão: Todos os ativos listados na questão podem ter sua liquidez aumentada com a digitalização, exceto as cédulas e moedas, que já são totalmente líquidas. Gabarito: a) Cédulas e moedas",
+  "incompleta": true
+ },
+ {
+  "id": "CG-BANC-6",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Relação Câmbio x Taxa de Juros",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2023 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 35",
+  "ano": 2023,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "Com base no diferencial entre as taxas de juros interna e externa, os agentes fazem projeções futuras do comportamento da taxa de câmbio R$/US$. Considere que um título brasileiro para 360 dias seja negociado, hoje, à taxa pré-fixada de 13,5% a.a., ao passo que um título americano, de igual maturidade, a 4,5% a.a. Admita, ainda, que a taxa de câmbio no mercado à vista seja cotada, hoje, a R$5,20/US$ e que, por simplificação, o risco-país seja igual a zero. Se for válida a paridade descoberta dos juros interno e externo, e se todos os demais fatores se mantiverem constantes, o mercado espera, hoje, que, nos próximos 360 dias, o Real brasileiro tenha uma desvalorização, em relação ao Dólar, de",
+  "alt": {
+   "A": "4,5%",
+   "B": "5%",
+   "C": "9%",
+   "D": "18%",
+   "E": "20%"
+  },
+  "gab": "C",
+  "just": {
+   "A": "Incorreta: é a taxa de juros dos EUA, não da desvalorização esperada",
+   "B": "Incorreta: \"5%\"",
+   "C": "Correta: \"9%\"",
+   "D": "Incorreta: é o somatório dos juros, não faz sentido aqui",
+   "E": "Incorreta: muito acima da diferença entre as taxas"
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-7",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Conselho Monetário Nacional - CMN",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2023 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 38",
+  "ano": 2023,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "Como parte integrante do Sistema Financeiro Nacional, o Conselho Monetário Nacional (CMN) funciona como instituição cuja função é predominantemente",
+  "alt": {
+   "A": "normativa",
+   "B": "executora",
+   "C": "bancária",
+   "D": "produtiva",
+   "E": "financeira"
+  },
+  "gab": "A",
+  "just": {
+   "A": "Correta: é a função central do CMN",
+   "B": "Incorreta: quem executa as políticas é o Banco Central",
+   "C": "Incorreta: não é uma instituição que opera como banco",
+   "D": "Incorreta: não produz bens ou serviços",
+   "E": "Incorreta: genérico e incorreto neste contexto"
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-8",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Política Monetária > Instrumentos de Política Monetária",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2023 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 40",
+  "ano": 2023,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "Desde 1999, o Brasil adota o regime de metas de inflação, que se caracteriza pelo anúncio prévio de uma meta para a variação do Índice de Preços ao Consumidor Amplo (IPCA). A principal variável operacional de política monetária utilizada pelo Banco Central para controlar a inflação é a",
+  "alt": {
+   "A": "alíquota de depósito compulsório",
+   "B": "taxa de juros de longo prazo",
+   "C": "taxa de redesconto",
+   "D": "taxa de Depósito Interbancário",
+   "E": "taxa básica de juros"
+  },
+  "gab": "E",
+  "just": {
+   "A": "Incorreta: usada para controlar a liquidez, mas não é a principal variável operacional",
+   "B": "Incorreta: não é usada diretamente na política monetária para controlar inflação",
+   "C": "Incorreta: é uma linha de crédito para bancos, não o principal instrumento contra inflação",
+   "D": "Incorreta: reflete operações entre bancos, influenciada pela Selic",
+   "E": "Correta: é o principal instrumento do Banco Central para controlar a inflação"
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-9",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Taxa de câmbio",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2023 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 39",
+  "ano": 2023,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "No caso de um regime de taxa de câmbio fixa entre o Real e o Dólar americano, verifica-se que as",
+  "alt": {
+   "A": "diferenças de taxa de inflação entre o Brasil e os Estados Unidos não alterariam a taxa de câmbio real entre as moedas desses dois países.",
+   "B": "políticas monetárias expansionistas nos Estados Unidos causariam recessão no Brasil.",
+   "C": "políticas monetárias no Brasil e nos Estados Unidos seriam sempre contracionistas.",
+   "D": "taxas de câmbio entre o Real e a moeda europeia seriam fixas.",
+   "E": "taxas de juros no Brasil e nos Estados Unidos seriam muito próximas, se houvesse muita mobilidade de capital financeiro entre esses dois países."
+  },
+  "gab": "E",
+  "just": {
+   "A": "Incorreta: com câmbio fixo, diferenças de inflação afetam sim o câmbio real",
+   "B": "Incorreta: não é regra que políticas expansionistas nos EUA causariam recessão no Brasil",
+   "C": "Incorreta: políticas monetárias não seriam sempre contracionistas",
+   "D": "Incorreta: a questão trata de câmbio entre real e dólar, não com a moeda europeia",
+   "E": "Correta: com câmbio fixo e alta mobilidade de capitais, as taxas de juros tenderiam a se alinhar entre os países"
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-10",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Relação Moeda x Taxa de Juros > Política Monetária",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2023 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 38",
+  "ano": 2023,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "Considerando-se o atual regime cambial brasileiro, uma redução pronunciada da taxa de juros dos Estados Unidos, relativamente à taxa de juros no Brasil, tenderia a fazer com que",
+  "alt": {
+   "A": "a moeda brasileira, o Real, se valorizasse cambialmente em relação ao Dólar americano.",
+   "B": "as exportações brasileiras para os Estados Unidos fossem cambialmente estimuladas.",
+   "C": "as reservas brasileiras de divisas em Dólar americano diminuíssem.",
+   "D": "os fluxos de capitais financeiros brasileiros para os Estados Unidos aumentassem.",
+   "E": "as importações brasileiras originárias dos Estados Unidos fossem cambialmente desestimuladas."
+  },
+  "gab": "A",
+  "just": {
+   "A": "Correta: o real tende a se valorizar frente ao dólar com entrada de capital estrangeiro",
+   "B": "Incorreta: a valorização do real torna as exportações menos competitivas, e não mais",
+   "C": "Incorreta: entrada de dólares tende a aumentar as reservas, e não diminuir",
+   "D": "Incorreta: os fluxos de capital tenderiam a vir para o Brasil, e não sair",
+   "E": "Incorreta: com o real valorizado, importações ficam mais baratas, e não desestimuladas"
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-11",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Mercado Primário e Secundário",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2023 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 33",
+  "ano": 2023,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "A principal razão que justifica a existência de um mercado primário de títulos públicos, administrado pelo Tesouro Nacional, é mobilizar recursos financeiros para o(a)",
+  "alt": {
+   "A": "combate à inflação",
+   "B": "financiamento das empresas",
+   "C": "financiamento dos déficits do governo",
+   "D": "equilíbrio do Balanço de Pagamentos do país",
+   "E": "estabilidade do mercado de trabalho"
+  },
+  "gab": "C",
+  "just": {
+   "A": "Incorreta: esse é papel da política monetária, conduzida pelo Banco Central",
+   "B": "Incorreta: ocorre no mercado privado, não via Tesouro",
+   "C": "Correta: é justamente para isso que o Tesouro emite títulos no mercado primário",
+   "D": "Incorreta: equilíbrio do Balanço de Pagamentos — não é função direta do mercado primário",
+   "E": "Incorreta: também não é finalidade desse mecanismo"
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-12",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Garantias do Sistema Financeiro Nacional",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2023 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 37",
+  "ano": 2023,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "Nos financiamentos destinados à compra de imóveis, as instituições financeiras exigem, do devedor, uma modalidade de garantia, operacionalizada através da oferta de um bem, que geralmente assume a forma de um imóvel. A garantia em questão é denominada",
+  "alt": {
+   "A": "fiança",
+   "B": "penhor mercantil",
+   "C": "aval",
+   "D": "fiança bancária",
+   "E": "hipoteca"
+  },
+  "gab": "E",
+  "just": {
+   "A": "Incorreta: envolve a responsabilidade de uma terceira pessoa (fiador), e não um bem",
+   "B": "Incorreta: normalmente recai sobre bens móveis, não imóveis",
+   "C": "Incorreta: usado em títulos de crédito, não é uma garantia real com bem imóvel",
+   "D": "Incorreta: é uma garantia prestada por um banco, não pelo próprio bem",
+   "E": "Correta: é a garantia real com base em imóvel, usada em financiamentos imobiliários"
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-13",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Bancos comerciais",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2023 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 31",
+  "ano": 2023,
+  "type": "mc",
+  "texto_base": "O Sistema Financeiro abriga o conjunto dos mercados monetário, cambial, de crédito e de capitais. No trecho seguinte, Mário Henrique Simonsen e Rubens Penha Cysne definem, de forma simplificada, o Sistema Monetário: O conjunto formado pelo Banco Central e pelos bancos comerciais recebe a denominação de Sistema Monetário. Trata-se do conjunto de instituições responsáveis pela criação de moeda, em sua versão mais estrita (o chamado M1). SIMONSEN, M.H. e CYSNE, R. P. Macroeconomia, 4. ed. São Paulo: Atlas, 1995, p.6. Adaptado.",
+  "enunciado": "No mercado monetário brasileiro, os bancos comerciais criam moeda nacional quando aumentam as(os)",
+  "alt": {
+   "A": "vendas de moeda estrangeira",
+   "B": "reservas voluntárias",
+   "C": "reservas compulsórias",
+   "D": "operações de empréstimos",
+   "E": "depósitos a prazo"
+  },
+  "gab": "D",
+  "just": {
+   "A": "Incorreta: estão ligadas ao mercado cambial, não à criação de moeda nacional",
+   "B": "Incorreta: são depósitos voluntários no Banco Central, sem impacto direto na criação de moeda",
+   "C": "Incorreta: reduzem a capacidade de empréstimos, ou seja, restringem a criação de moeda",
+   "D": "Correta: ao conceder empréstimos, os bancos criam moeda escritural",
+   "E": "Incorreta: não se confundem com moeda de alta liquidez (à vista), e não criam moeda diretamente"
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-14",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Relação Câmbio x Balança Comercial (exportações e importações)",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2023 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 34",
+  "ano": 2023,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "Se os preços das mercadorias produzidas no Brasil e nos Estados Unidos forem calculados em uma mesma moeda comum (por exemplo, em Dólar americano) e, na pressuposição de que todos os demais fatores permaneçam constantes, uma desvalorização real da moeda brasileira em relação ao Dólar americano",
+  "alt": {
+   "A": "desestimulará as exportações brasileiras para os Estados Unidos.",
+   "B": "tornará relativamente mais baratas as viagens turísticas dos brasileiros para os Estados Unidos.",
+   "C": "encarecerá relativamente os produtos exportados do Brasil para os Estados Unidos.",
+   "D": "barateará relativamente os produtos exportados do Brasil para os Estados Unidos.",
+   "E": "manterá inalterados os preços dos produtos exportados do Brasil para os Estados Unidos."
+  },
+  "gab": "D",
+  "just": {
+   "A": "Incorreta: uma desvalorização estimula, e não desestimula, as exportações",
+   "B": "Incorreta: a desvalorização encarece viagens de brasileiros ao exterior",
+   "C": "Incorreta: os produtos ficam mais baratos, não mais caros",
+   "D": "Correta: os produtos brasileiros ficam mais baratos no exterior, estimulando exportações",
+   "E": "Incorreta: os preços relativos mudam com a desvalorização"
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-15",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Política Monetária",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2023 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 32",
+  "ano": 2023,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "Na hipótese de que todos os demais fatores permaneçam constantes, a sobrevalorização do Real brasileiro em relação ao Dólar norte\u0002americano, em termos reais, por longo período de tempo, exerce efeito",
+  "alt": {
+   "A": "positivo sobre as exportações brasileiras",
+   "B": "neutro sobre as exportações brasileiras",
+   "C": "negativo sobre as viagens turísticas dos brasileiros aos Estados Unidos",
+   "D": "negativo sobre as importações brasileiras",
+   "E": "negativo sobre as exportações brasileiras"
+  },
+  "gab": "E",
+  "just": {
+   "A": "Incorreta: a sobrevalorização prejudica, e não favorece, as exportações",
+   "B": "Incorreta: o efeito não é neutro, é claramente negativo",
+   "C": "Incorreta: viagens ao exterior seriam favorecidas com moeda valorizada",
+   "D": "Incorreta: importações são favorecidas, não prejudicadas",
+   "E": "Correta: exportações são prejudicadas com a moeda nacional sobrevalorizada"
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-16",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Garantias do Sistema Financeiro Nacional",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2023 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 39",
+  "ano": 2023,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "No mercado de crédito, é comum financiar a aquisição de bens imóveis usando garantias para o acesso a crédito com taxas de juros mais baixas. Das opções de garantia permitidas para o financiamento imobiliário nomeadas abaixo, qual delas requer a transferência do registro do imóvel para o credor?",
+  "alt": {
+   "A": "Hipoteca",
+   "B": "Penhor",
+   "C": "Alienação Fiduciária",
+   "D": "Aval",
+   "E": "Fiança"
+  },
+  "gab": "C",
+  "just": {
+   "A": "Incorreta: o imóvel permanece no nome do devedor",
+   "B": "Incorreta: recai sobre bens móveis",
+   "C": "Correta: exige a transferência do registro do imóvel ao credor",
+   "D": "Incorreta: garantia pessoal, sem envolver imóvel",
+   "E": "Incorreta: também é uma garantia pessoal, sem vínculo com o bem"
+  },
+  "comentario": null,
+  "incompleta": true
+ },
+ {
+  "id": "CG-BANC-17",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Juros Nominais x Reais",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2023 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 39",
+  "ano": 2023,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "Em determinado país, a taxa de inflação durante certo ano foi de 10%. No início desse ano, um investidor aplicou R$ 100,00 e recebeu, no final do ano, R$ 113,30, líquido de impostos. Nesse contexto, a taxa de juros real obtida pelo investidor foi de",
+  "alt": {
+   "A": "23,3% ao ano",
+   "B": "13,3% ao ano",
+   "C": "3,3% ao ano",
+   "D": "3% ao ano",
+   "E": "0,3% ao ano"
+  },
+  "gab": "D",
+  "just": null,
+  "comentario": "Enunciado: • Inflação no ano: 10% • Investimento: R$ 100,00 • Valor final: R$ 113,30 (líquido) • Objetivo: descobrir a taxa de juros real Passo 1 – Calcular a taxa de juros nominal: O investidor aplicou R$ 100,00 e recebeu R$ 113,30. Logo, o rendimento nominal foi: 113,30 - 100 = 13,30 {13,3% ao ano} Passo 2 – Aplicar a fórmula da taxa de juros real: Conclusão: Embora o rendimento nominal tenha sido de 13,3%, ao descontar a inflação de 10%, o ganho real do investidor foi de 3%. Gabarito: d) 3% ao ano",
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-18",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Banco Central do Brasil (BACEN)",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2023 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 31",
+  "ano": 2023,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "Um consultor financeiro capta clientela para investir em instituição financeira legalmente autorizada a funcionar pelo Banco Central do Brasil, sendo eficiente na sua atividade. Em determinado momento, é informado pelo seu contato na referida instituição de que um dos indivíduos indicados estaria realizando operações de aportes de recursos em descompasso com sua capacidade financeira. Nos termos da Carta Circular nº 4.001, de 29 de janeiro de 2020, os fatos descritos pertinentes aos aportes constituem a ocorrência de indícios de suspeita de lavagem de dinheiro para fins dos procedimentos relacionados às suas atividades financeiras de",
+  "alt": {
+   "A": "monitoramento",
+   "B": "bloqueio",
+   "C": "interdição",
+   "D": "exclusão",
+   "E": "análise"
+  },
+  "gab": "A",
+  "just": null,
+  "comentario": "A Carta Circular nº 4.001/2020 traz exemplos de indícios de lavagem de dinheiro, incluindo: \"Realização de operações em descompasso com a capacidade financeira do cliente.\" Nesse caso, a instituição deve adotar procedimentos compatíveis com o risco identificado. Isso inclui: • Monitoramento mais rigoroso da conta ou do cliente • Eventual comunicação da operação ao COAF • Análise mais detalhada do perfil e das movimentações Análise das alternativas: • monitoramento → correta. É a primeira medida prevista nos procedimentos de prevenção. • bloqueio → medida extrema, só em casos específicos e com respaldo legal. • interdição → se refere a incapacidade civil, não se aplica aqui. • exclusão → não é uma ação prevista de imediato nesse tipo de indício. • análise → embora seja parte do processo, a ação formal que consta nas normas é monitoramento. A medida imediata cabível diante de indício como esse é monitorar o cliente e suas operações. Gabarito: a) monitoramento",
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-19",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Conceitos Básicos sobre moeda",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2023 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 35",
+  "ano": 2023,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "As políticas de afrouxamento monetário (Quantitative Easing), que vêm norteando as políticas monetárias do Federal Reserve (o Banco Central dos Estados Unidos) e do Banco Central Europeu (BCE), desde a crise financeira global de 2008, são consideradas políticas monetárias não convencionais, porque, na prática, acarretam",
+  "alt": {
+   "A": "aumento das taxas de redesconto",
+   "B": "elevação dos percentuais de depósitos compulsórios",
+   "C": "aumento das taxas de juros básicas de curto prazo",
+   "D": "expansão primária de moeda",
+   "E": "fuga do dólar como moeda-reserva internacional"
+  },
+  "gab": "D",
+  "just": {
+   "A": "Incorreta: → incorreta. O objetivo é facilitar crédito, não encarecer.",
+   "B": "Incorreta: elevação dos compulsórios → incorreta. Compulsórios maiores retiram dinheiro da economia.",
+   "C": "Incorreta: aumento das taxas de juros básicas → incorreta. O QE é usado quando os juros estão no limite inferior.",
+   "D": "Correta: → correta. O banco central cria moeda para comprar ativos e aumentar a liquidez.",
+   "E": "Incorreta: fuga do dólar como reserva → incorreta. O dólar continua sendo a principal moeda de reserva mundial."
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-20",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Lei Complementar nº105/2001",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2023 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 38",
+  "ano": 2023,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "Dois amigos de longa data pretendem empreender, em sociedade, para prestação de serviços, que serão especificados no contrato social a ser elaborado. Um deles, sem comunicar ao seu futuro sócio, realiza pesquisas para certificar a idoneidade financeira do amigo. Para isso, contata o gerente de instituição financeira que, por força dos laços profissionais com quem pediu a pesquisa, fornece os elementos constantes nos cadastros de dados que indicam a vida financeira do outro. Nos termos da Lei Complementar nº 105/2001, e suas alterações, as informações prestadas",
+  "alt": {
+   "A": "são lícitas, uma vez que protegem a futura sociedade empresarial.",
+   "B": "necessitam de autorização do Banco Central do Brasil.",
+   "C": "são fornecidas com dados bancários e realizam o propósito de lucro.",
+   "D": "têm base no relacionamento profissional-cliente.",
+   "E": "rompem o sigilo bancário, pois não têm previsão normativa."
+  },
+  "gab": "E",
+  "just": {
+   "A": "Incorreta: são lícitas, uma vez que protegem a futura sociedade empresarial → Incorreta. Não há exceção legal ao sigilo bancário para esse tipo de situação.",
+   "B": "Incorreta: necessitam de autorização do Banco Central do Brasil → Incorreta. O Banco Central pode requisitar dados, mas não autoriza gerente a fornecê-los a terceiros.",
+   "C": "Incorreta: são fornecidas com dados bancários e realizam o propósito de lucro → Incorreta. Ainda que haja interesse comercial, o sigilo bancário prevalece.",
+   "D": "Incorreta: têm base no relacionamento profissional-cliente → Incorreta. O relacionamento entre o solicitante e o gerente não anula o dever legal de sigilo.",
+   "E": "Correta: Não existe previsão legal que autorize esse tipo de compartilhamento sem consentimento."
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-21",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Operações de Financiamento > Crédito rural",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2023 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 34",
+  "ano": 2023,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "O crédito rural atende a diversas finalidades do setor rural. A modalidade de crédito rural, destinado ao financiamento das despesas normais dos ciclos produtivos, da compra de insumos à fase de colheita, é denominada crédito de",
+  "alt": {
+   "A": "investimento",
+   "B": "industrialização",
+   "C": "custeio",
+   "D": "comercialização",
+   "E": "estoque regulador"
+  },
+  "gab": "C",
+  "just": null,
+  "comentario": "A modalidade correta é o crédito de custeio, pois é ele quem financia os gastos operacionais e rotineiros do produtor rural durante o ciclo produtivo — desde o preparo do solo até a colheita. Esse crédito serve para cobrir despesas como: • compra de sementes, fertilizantes, defensivos e ração; • contratação de mão de obra temporária; • combustível, trato dos animais e colheita. É um crédito de curto prazo, usado para manter o funcionamento da atividade produtiva no dia a dia. Explicando as outras modalidades de crédito rural: a) Investimento Voltado para a aquisição de bens duráveis e melhorias permanentes, como tratores, sistemas de irrigação, currais e benfeitorias. É de longo prazo, pois visa aumentar a capacidade produtiva futura. b) Industrialização Destinado a cooperativas e agroindústrias que fazem a transformação dos produtos agropecuários, como leite em queijo, soja em óleo, etc. Não é usado diretamente no campo, mas no pós-produção. d) Comercialização Ajuda o produtor a vender sua produção em melhores condições de mercado. Permite, por exemplo, armazenar o produto e vendê-lo quando o preço estiver mais favorável. Utilizado após a colheita. e) Estoque regulador Não se destina diretamente ao produtor rural. É utilizado por órgãos públicos, como a CONAB, para formar estoques governamentais e intervir no mercado, regulando preços e oferta de alimentos.",
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-22",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Operações de Tesouraria",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2023 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 35",
+  "ano": 2023,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "A função principal das operações de Tesouraria bancária é",
+  "alt": {
+   "A": "aprimorar a qualidade de atendimento aos clientes.",
+   "B": "ampliar o uso de serviços digitais nas transações financeiras.",
+   "C": "administrar os fluxos de despesas e receitas da instituição financeira, visando a controlar os gastos e a maximizar os lucros.",
+   "D": "aumentar a carteira de serviços financeiros oferecidos aos clientes.",
+   "E": "gerenciar as atividades de marketing, publicidade e propaganda da instituição financeira."
+  },
+  "gab": "C",
+  "just": {
+   "A": "Incorreta: aprimorar atendimento → incorreta. Essa é função da área de relacionamento/comercial.",
+   "B": "Incorreta: ampliar serviços digitais → incorreta. Relaciona-se à área de tecnologia/inovação.",
+   "C": "Correta: administrar os fluxos de despesas e receitas da instituição financeira, visando a controlar os gastos e a maximizar os lucros → correta. Essa é a função central da Tesouraria.",
+   "D": "Incorreta: aumentar a carteira de serviços → incorreta. Essa é responsabilidade da área de produtos e negócios.",
+   "E": "Incorreta: gerenciar marketing e publicidade → incorreta. É função da área de comunicação e marketing."
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-23",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Legislação anticorrupção: Lei nº 12.846/2013",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2023 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 32",
+  "ano": 2023,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "Um indivíduo foi selecionado para integrar os quadros de determinada companhia que presta serviços de engenharia para setores públicos e privados. Em função de suas habilidades, foi incluído em programa de treinamento para coordenar medidas anticorrupção na empresa. Um dos módulos apresenta as sanções passíveis de ocorrer. Nos termos da Lei no 12.846/2013, na esfera administrativa, serão aplicadas às pessoas jurídicas consideradas responsáveis pelos atos lesivos previstos nessa Lei as seguintes sanções:",
+  "alt": {
+   "A": "multa, até 5% do faturamento bruto do último exercício anterior ao da instauração do processo administrativo, excluídos os tributos, a qual nunca será inferior à vantagem auferida, quando for possível sua estimação.",
+   "B": "multa, até 10% do faturamento bruto do último exercício anterior ao da instauração do processo administrativo, excluídos os tributos, a qual nunca será inferior à vantagem auferida, quando for possível sua estimação.",
+   "C": "multa, até 15% do faturamento bruto do último exercício anterior ao da instauração do processo administrativo, excluídos os tributos, a qual nunca será inferior à vantagem auferida, quando for possível sua estimação.",
+   "D": "multa, até 20% do faturamento bruto do último exercício anterior ao da instauração do processo administrativo, excluídos os tributos, a qual nunca será inferior à vantagem auferida, quando for possível sua estimação.",
+   "E": "multa, até 25% do faturamento bruto do último exercício anterior ao da instauração do processo administrativo, excluídos os tributos, a qual nunca será inferior à vantagem auferida, quando for possível sua estimação."
+  },
+  "gab": "D",
+  "just": null,
+  "comentario": "A Lei nº 12.846/2013, conhecida como Lei Anticorrupção Empresarial, trata da responsabilização objetiva de pessoas jurídicas por atos contra a administração pública, nacional ou estrangeira. Na esfera administrativa, essa lei prevê duas sanções principais: 1. Multa: ○ De 0,1% a 20% do faturamento bruto da empresa no último exercício anterior ao da instauração do processo administrativo. ○ Não pode ser inferior à vantagem obtida, se for possível calculá-la. 2. Publicação extraordinária da decisão condenatória: ○ A empresa é obrigada a tornar pública a sanção sofrida, em meios de comunicação de grande circulação, no seu próprio site e em sede física da empresa. ○ Serve para dar transparência e reforçar o caráter pedagógico da punição. Essas sanções são exclusivas da esfera administrativa. Já as sanções judiciais, previstas na mesma lei, envolvem suspensão de atividades, proibição de receber incentivos públicos, dissolução compulsória da empresa, entre outras — mas não são o foco desta questão. Gabarito: d) multa, até 20% do faturamento bruto do último exercício anterior ao da instauração do processo administrativo, excluídos os tributos, a qual nunca será inferior à vantagem auferida, quando for possível sua estimação.",
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-24",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Operações de Financiamento > Crédito rural",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2023 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 34",
+  "ano": 2023,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "O crédito rural é a modalidade de financiamento destinado ao segmento rural. Ele atende a diversas finalidades das empresas que atuam no setor agropecuário. O crédito rural destinado ao financiamento da aquisição de equipamentos, como tratores e colheitadeiras, por parte dos produtores agropecuários, atende à finalidade de crédito de",
+  "alt": {
+   "A": "investimento",
+   "B": "custeio",
+   "C": "comercialização",
+   "D": "industrialização",
+   "E": "exportação"
+  },
+  "gab": "A",
+  "just": {
+   "A": "Correta: → correta. Financia bens duráveis, obras e melhorias estruturais.",
+   "B": "Incorreta: → Financia o ciclo produtivo de curto prazo (sementes, fertilizantes, ração, colheita).",
+   "C": "Incorreta: → Permite ao produtor armazenar a produção e vender depois, com melhores condições de mercado.",
+   "D": "Incorreta: → Destinado a cooperativas e agroindústrias que transformam produtos agropecuários.",
+   "E": "Incorreta: → Crédito voltado à venda da produção no mercado externo (linha menos comum e específica)."
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-25",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Política Cambial > Noções de Políticas Econômicas > Taxa de câmbio",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 31",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "As relações internacionais implicam relações de trocas entre as moedas, ou seja, a variável econômica conhecida como taxa de câmbio. Assim, quanto mais valorizada for a moeda de um país, menor será o poder de competitividade do produto desse país, piorando o saldo em transações correntes. Nesse sentido, uma valorização cambial",
+  "alt": {
+   "A": "desestimula tanto as importações quanto as exportações, mas com uma desvalorização cambial ocorre o inverso.",
+   "B": "desestimula as importações e estimula as exportações, e com uma desvalorização cambial ocorre o mesmo.",
+   "C": "desestimula as importações e estimula as exportações, mas com uma desvalorização cambial ocorre o inverso.",
+   "D": "estimula as importações e desestimula as exportações, e com uma desvalorização cambial ocorre o mesmo.",
+   "E": "estimula as importações e desestimula as exportações, mas com uma desvalorização cambial ocorre o inverso."
+  },
+  "gab": "E",
+  "just": {
+   "A": "Incorreta: Uma valorização cambial estimula importações, não desestimula.",
+   "B": "Incorreta: Está invertida: valorização cambial desestimula exportações e estimula importações.",
+   "C": "Incorreta: Mesma inversão de causa e efeito.",
+   "D": "Incorreta: Diz que desvalorização tem o mesmo efeito que valorização, o que é falso.",
+   "E": "Correta: Resume com precisão os efeitos: - Valorização cambial → estimula importações, desestimula exportações - Desvalorização cambial → desestimula importações, estimula exportações"
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-26",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Política Cambial > Taxa de câmbio",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 34",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "Com a pandemia, observou-se intensa volatilidade das taxas de câmbio cotadas nos mercados de câmbio à vista no Brasil. Segundo dados do Banco Central do Brasil, a taxa de câmbio média negociada nos mercados à vista foi de R$5,46/US$ em agosto de 2020, comparativamente à taxa média de R$5,28/US$, observada em julho desse mesmo ano. Sendo assim, constata-se que, entre julho e agosto de 2020, o Real brasileiro mostrou, em relação ao Dólar norte- americano,",
+  "alt": {
+   "A": "apreciação média de cerca de 3,41%, em termos nominais",
+   "B": "apreciação média de cerca de 3,41%, em termos reais",
+   "C": "depreciação média de cerca de 3,41%, em termos nominais",
+   "D": "depreciação média de cerca de 3,41%, em termos reais",
+   "E": "a mesma paridade nominal do poder de compra"
+  },
+  "gab": "C",
+  "just": {
+   "A": "Incorreta: O real não se apreciou, ele se desvalorizou.",
+   "B": "Incorreta: Além de errar o tipo de movimento (apreciação), ainda fala em termos reais, o que não é o caso aqui.",
+   "C": "Correta: A taxa de câmbio subiu, o real sofreu depreciação, e foi uma variação nominal.",
+   "D": "Incorreta: Embora fale corretamente em depreciação, o termo \"reais\" está incorreto aqui.",
+   "E": "Incorreta: A taxa de câmbio mudou, então não houve manutenção da paridade."
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-27",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Instrumentos de Política Monetária > Política Monetária",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 34",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": "Com evidências do enorme descolamento entre as taxas de juros de curto e de longo prazo no Brasil, o texto abaixo reproduz matéria jornalística, publicada no início de agosto de 2020, dando conta da enorme incerteza futura associada aos impactos adversos decorrentes da crise pandêmica da Covid-19 sobre a economia brasileira. Os juros futuros encerraram os negócios desta segunda-feira em alta firme, afetados por um movimento de maior incorporação de prêmio de risco ao longo da curva a termo, especialmente nos trechos mais longos (com vencimento no longo prazo). No fim da sessão regular, a taxa do contrato de Depósito Interfinanceiro (DI) para janeiro de 2021 passava de 1,87% no ajuste anterior para 1,88%; a do DI para janeiro de 2022 ia de 2,65% para 2,67%; a do contrato para janeiro de 2023 subia de 3,76% para 3,79%; a do DI para janeiro de 2025 escalava de 5,40% para 5,47%; e a do contrato para janeiro de 2027 saltava de 6,35% para 6,43%. REZENDE, V. Risco fiscal leva a alta das taxas de juros futuros e curva tem maior inclinação desde fim de junho. Valor Econômico, 10/08/2020. Disponível em: <https://valorinveste.globo.com/produtos/renda-fixa/noticia/2020/08/10/risco-fiscal-leva-a-alta--das-taxas-de-juros-futuro-e-curva-tem\u0002maior-inclinacao-desde--fi m-de-junho.ghtml>. Acesso em: 7 fev. 2021. Adaptado.",
+  "enunciado": "Para minorar os impactos da crise, a Emenda Constitucional n o 106, de 7 de maio de 2020, conhecida como o “Orçamento de Guerra”, instituiu uma diversidade de medidas nos âmbitos fiscal, financeiro e de contratações para enfrentamento da calamidade pública nacional, decorrente da pandemia da Covid-19. Dentre as medidas aprovadas, o Banco Central do Brasil ficou autorizado, temporariamente, a operar com instrumentos de política monetária considerados não convencionais. A medida de política monetária não convencional, por parte do Banco Central do Brasil, que poderia ter estimulado a redução das taxas de juros de longo prazo no ano passado é a",
+  "alt": {
+   "A": "redução da taxa de juros básica de curto prazo (Selic)",
+   "B": "venda de títulos públicos e privados no mercado secundário",
+   "C": "compra de títulos públicos e privados no mercado secundário",
+   "D": "redução do percentual dos depósitos compulsórios",
+   "E": "venda de títulos mediante operações compromissadas"
+  },
+  "gab": "C",
+  "just": {
+   "A": "Incorreta: redução da Selic – Incorreta. A redução da Selic é uma política convencional, e a questão trata de uma não convencional.",
+   "B": "Incorreta: venda de títulos – Incorreta. A venda de títulos tem efeito contracionista (retira dinheiro da economia), o oposto do que se deseja em tempos de crise.",
+   "C": "Correta: ✅ Correta. Trata-se da medida excepcional autorizada pela Emenda 106, com efeito expansionista, típica de política monetária não convencional.",
+   "D": "Incorreta: redução do compulsório – Incorreta. Embora seja uma forma de estímulo monetário, não se trata da medida destacada na questão.",
+   "E": "Incorreta: venda de títulos com recompra casada – Incorreta. Isso é uma operação compromissada, instrumento tradicional de política monetária."
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-28",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Política Monetária",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 37",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "Um dos fatos mais comemorados pelos analistas econômicos no Brasil foi a queda histórica das taxas de juros básicas de curto prazo (Selic), ocorrida nos últimos três anos. Entre fevereiro de 2018 e janeiro de 2021, a Selic havia recuado de 6,75% a.a. para 2,00% a.a. Considerando-se o arcabouço da política monetária vigente no Brasil, baseado no regime de metas para a inflação, os dois fatores que permitiram tamanha queda dos juros básicos no Brasil no período foram a",
+  "alt": {
+   "A": "redução da dívida bruta do setor público como proporção do PIB e a prolongada recessão ocorrida no período.",
+   "B": "queda dos preços das commodities e o menor impacto da desvalorização do real sobre os preços internos.",
+   "C": "eficácia dos controles de preços e a melhora das condições externas.",
+   "D": "ancoragem das expectativas de inflação e o elevado nível médio de capacidade ociosa registrado na economia brasileira no período.",
+   "E": "queda dos preços dos alimentos e a redução dos spreads bancários."
+  },
+  "gab": "D",
+  "just": null,
+  "comentario": "A questão aborda os fatores que permitiram a forte redução da taxa Selic no Brasil entre 2018 e 2021, dentro do regime de metas para a inflação. O regime de metas exige que o Banco Central mantenha a inflação dentro de um intervalo pré-estabelecido. Se as expectativas de inflação estiverem controladas (ancoradas), o BC tem espaço para reduzir os juros sem colocar em risco a estabilidade dos preços. Explicando os dois fatores do gabarito correto: 1. Ancoragem das expectativas de inflação: Quando o mercado acredita que a inflação futura ficará próxima da meta, o Banco Central sente mais confiança para reduzir os juros, pois não há risco iminente de descontrole inflacionário. 2. Capacidade ociosa elevada: Uma economia em recessão ou crescimento fraco, com muita capacidade produtiva sem uso (indústrias, fábricas, trabalhadores), tem baixa pressão inflacionária, o que favorece uma política monetária mais expansionista (com juros menores). Análise das alternativas incorretas: • a) Redução da dívida e recessão são importantes, mas não são os fatores centrais do regime de metas de inflação. • b) Queda de commodities ajuda no controle de preços, mas o impacto da desvalorização do real costuma aumentar a inflação, não reduzi-la. • c) Controles de preços são políticas intervencionistas e não fazem parte do regime de metas moderno. Além disso, melhorar condições externas não justifica diretamente a queda da Selic.",
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-29",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Banco Central do Brasil (BACEN) > Instituições Supervisoras > Comitê de Política Monetária - COPOM > Estrutura do Sistema Financeiro Nacional",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 33",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "Dentro do Sistema de Metas para a inflação, o Conselho Monetário Nacional (CMN) estabelece a meta para a inflação. A partir dessa meta, o Comitê de Política Monetária (Copom) do Banco Central do Brasil (Bacen) reúne-se periodicamente para analisar a economia brasileira. Nesse contexto, é atribuição do Copom",
+  "alt": {
+   "A": "definir a meta da taxa Selic.",
+   "B": "determinar o papel do Bacen no mercado cambial.",
+   "C": "formular normas aplicáveis ao Sistema Financeiro Nacional (SFN).",
+   "D": "divulgar, diariamente, a taxa de juros de curto prazo para operações realizadas no mercado financeiro.",
+   "E": "autorizar o funcionamento das instituições financeiras e de outras entidades conforme legislação em vigor."
+  },
+  "gab": "A",
+  "just": null,
+  "comentario": "No Sistema de Metas para a Inflação, o funcionamento é dividido entre dois órgãos: • CMN (Conselho Monetário Nacional): define a meta de inflação que o país deve perseguir. • Copom (Comitê de Política Monetária): define a taxa básica de juros da economia, a Selic, que é o principal instrumento para manter a inflação dentro da meta estabelecida pelo CMN. Função do Copom: O Copom é um comitê formado por membros da diretoria do Banco Central do Brasil e se reúne, geralmente, a cada 45 dias, para: • Analisar o cenário econômico interno e externo • Definir a meta da taxa Selic • Publicar a Ata do Copom, explicando as decisões e perspectivas O objetivo da definição da taxa Selic é controlar a inflação, mantendo-a dentro da meta estabelecida. Análise das alternativas incorretas: • b) determinar o papel do Bacen no mercado cambial Errado. O papel do Bacen no câmbio já está definido em lei. O Copom não tem essa atribuição. • c) formular normas aplicáveis ao Sistema Financeiro Nacional (SFN) Errado. Essa é função do CMN, não do Copom. • d) divulgar, diariamente, a taxa de juros de curto prazo para operações realizadas no mercado financeiro Errado. As taxas diárias são apuradas e divulgadas por outras áreas do Bacen, não pelo Copom. • e) autorizar o funcionamento das instituições financeiras e de outras entidades conforme legislação em vigor Errado. Essa é uma atribuição do Banco Central, por meio de outras áreas técnicas, e não do Copom. Gabarito: a) definir a meta da taxa Selic.",
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-30",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Garantias do Sistema Financeiro Nacional > Alienação Fiduciária",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 37",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": "O anúncio seguinte constava no site do Banco do Brasil no dia 8 de fevereiro de 2021: Financiamento de veículos Financie o seu veículo, novo ou usado, com as melhores opções e taxas reduzidas até 28 de fevereiro. Durante a promoção, é possível financiar* carros novos e seminovos (até 2 anos de fabricação) com condições diferenciadas. Você pode fazer tudo sem precisar comparecer a uma agência. Basta acessar o App BB para simular as condições, escolher a opção que se encaixa no seu orçamento e finalizar a contratação com o envio dos documentos. *Crédito sujeito à aprovação cadastral e demais condições do produto. Banco do Brasil. Disponível em: <https://www.bb.com.br/pbb/pagina-inicial/voce/produtos-e\u0002servicos/financiamentos/financiar-veiculos#/>. Acesso em: 8 fev. 2021.",
+  "enunciado": "A nota descrita em asterisco (*) destaca que, além da análise cadastral, a aprovação do crédito está sujeita às “demais condições do produto”. Uma dessas condições diz respeito à garantia do financiamento que, no caso supramencionado, será o próprio veículo a ser comprado pelo devedor. Trata-se de uma forma de garantia denominada",
+  "alt": {
+   "A": "alienação fiduciária",
+   "B": "aval",
+   "C": "penhor mercantil",
+   "D": "fiança",
+   "E": "hipoteca"
+  },
+  "gab": "A",
+  "just": null,
+  "comentario": "A alienação fiduciária é uma modalidade de garantia muito comum em financiamentos de veículos e imóveis. Nesse tipo de operação: • O bem financiado (como o carro) é transferido ao credor em caráter fiduciário, ou seja, a propriedade do bem é do banco até o pagamento total da dívida. • O devedor permanece com a posse direta do bem (usa normalmente o veículo), mas não é o proprietário legal até quitar a dívida. • Em caso de inadimplência, o credor pode retomar o bem de forma mais célere do que em outras garantias, como a hipoteca. Gabarito: a) alienação fiduciária.",
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-31",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Taxa de câmbio > Política Cambial",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 32",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "A relação entre a mudança de percentual na taxa de câmbio à vista, ao longo do tempo, e o diferencial entre taxas de juros comparáveis em diferentes mercados de capitais nacionais é conhecida como o efeito Fisher internacional. O Fisher-open, como é frequentemente chamado, indica que as taxas de câmbio à vista devem mudar em uma quantidade",
+  "alt": {
+   "A": "diferente, mas em direção oposta à diferença nas taxas de juros entre dois países.",
+   "B": "diferente, mas na mesma direção da diferença nas taxas de juros entre dois países.",
+   "C": "desconhecida, mas na mesma direção da diferença nas taxas de juros entre dois países.",
+   "D": "igual, mas em direção oposta à diferença nas taxas de juros entre dois países.",
+   "E": "igual, mas na mesma direção da diferença nas taxas de juros entre dois países."
+  },
+  "gab": "D",
+  "just": {
+   "A": "Incorreta: O termo “diferente” contradiz o princípio do Fisher, que prevê igualdade na magnitude.",
+   "B": "Incorreta: Além de “diferente”, erra também ao indicar a mesma direção, quando na verdade é a direção oposta.",
+   "C": "Incorreta: O Fisher open prevê essa variação cambial, ela não é desconhecida.",
+   "D": "Correta: Essa é exatamente a definição do efeito Fisher internacional: o câmbio varia igual ao diferencial de juros, mas em direção oposta, impedindo arbitragem.",
+   "E": "Incorreta: A direção é oposta, e não a mesma."
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-32",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Lei Geral de Proteção de Dados (LGPD): Lei nº 13.709, de 14 de agosto de 2018 e suas alterações.",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 35",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "Um determinado banco programou uma campanha de empréstimos a juros baixos, com o escopo de angariar clientes para sua carteira de mutuários. Após ampla campanha de divulgação, vários pretendentes compareceram às agências bancárias, onde receberam informações de que deveriam subscrever fichas com informações pessoais e autorizar que o banco as divulgasse sempre que julgasse necessário e sem que houvesse necessidade de essa divulgação ser previamente comunicada à clientela. Nos termos da Lei no 13.709, de 14 de agosto de 2018, a cláusula de divulgação deve obedecer ao princípio da",
+  "alt": {
+   "A": "negociação",
+   "B": "taxação",
+   "C": "menção",
+   "D": "referência",
+   "E": "transparência"
+  },
+  "gab": "E",
+  "just": {
+   "A": "Incorreta: Não é princípio da LGPD. A relação entre o titular e o controlador de dados não se baseia em negociação, mas em consentimento e direitos garantidos por lei.",
+   "B": "Incorreta: Termo relacionado à cobrança de impostos. Não tem relação com o tratamento de dados pessoais.",
+   "C": "Incorreta: Não é princípio jurídico. Apenas \"mencionar\" algo não assegura o direito à informação clara, exigido pela LGPD.",
+   "D": "Incorreta: Também não é um princípio legal aplicável. O termo não possui vínculo com a proteção de dados pessoais.",
+   "E": "Correta: A LGPD determina que o tratamento de dados respeite o princípio da transparência, permitindo ao titular acompanhar como e para que seus dados estão sendo utilizados."
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-33",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Comissão de Valores Mobiliários - CVM",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 40",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "Sr. W é gerente de área do Banco B, tendo-se especializado no setor de mercado de capitais e atuado no lançamento de diversas ações na Bolsa de Valores, sempre conseguindo bater suas metas, diante da quantidade de clientes abonados e afetos ao risco, que sua carteira possui. Sua área também atinge as operações diárias com o oferecimento de consultoria e aplicações. Um dos seus clientes, atuando diretamente na Bolsa, sem sua intermediação, obtém ganho expressivo em única operação, o que gerou a abertura de inquérito administrativo pela Comissão de Valores Mobiliários. Por força de relações pessoais, o responsável pelo inquérito solicita ao gerente W cópias das movimentações financeiras do investigado. Nos Termos da Lei Complementar no 105/2001, a Comissão de Valores Mobiliários",
+  "alt": {
+   "A": "pode quebrar o sigilo bancário do aplicador em ações no mercado de capitais investigado.",
+   "B": "deve requerer, diretamente à instituição financeira conveniada, informações sobre as operações bancárias do investigado.",
+   "C": "deve solicitar, à autoridade judiciária competente, o levantamento do sigilo do investigado.",
+   "D": "deve oficiar ao Banco Central para compartilhar as informações bancárias do investigado.",
+   "E": "tem vedada a possibilidade de obter informações vinculadas ao sigilo bancário do investigado."
+  },
+  "gab": "C",
+  "just": {
+   "A": "Incorreta: Só o Judiciário pode autorizar a quebra do sigilo.",
+   "B": "Incorreta: A CVM não pode requisitar diretamente. Deve solicitar ao Judiciário.",
+   "C": "Correta: É o que diz literalmente a LC nº 105/2001 quanto à atuação da CVM.",
+   "D": "Incorreta: O BACEN não é intermediário nesse caso.",
+   "E": "Incorreta: A CVM pode obter sim, desde que com ordem judicial."
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-34",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Papel do Banco Central > Banco Central do Brasil (BACEN)",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 31",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "A pandemia do coronavírus, declarada em março de 2020, alterou significativamente as relações sociais e econômicas ao redor do globo. Em resposta, autoridades mundiais atuaram tempestivamente, recorrendo a instrumentos monetários para dinamizar a economia, associando estímulo monetário com controle inflacionário. Com essa finalidade, no Brasil, em agosto de 2020, o Banco Central do Brasil (Bacen) anunciou a utilização de um instrumento denominado",
+  "alt": {
+   "A": "Teto dos gastos",
+   "B": "Isenção tributária",
+   "C": "Dominância fiscal",
+   "D": "Foward guidance",
+   "E": "Quantitative easing"
+  },
+  "gab": "D",
+  "just": {
+   "A": "Incorreta: É uma regra fiscal que limita o crescimento das despesas públicas. Não é instrumento de política monetária.",
+   "B": "Incorreta: É uma medida fiscal, não monetária.",
+   "C": "Incorreta: Situação em que a política fiscal impede a eficácia da política monetária, não se trata de instrumento adotado pelo Bacen em 2020.",
+   "D": "Correta: Forward guidance Correta – Foi o instrumento adotado pelo Banco Central para sinalizar manutenção de juros baixos no cenário pós-COVID.",
+   "E": "Incorreta: É a compra direta de ativos pelo banco central. Não foi o instrumento utilizado pelo Bacen em 2020."
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-35",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Banco Central do Brasil (BACEN)",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 33",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": "Considere o texto a seguir para responder às questões de nos 32 e 33. A crise econômica causada pela pandemia do novo coronavírus provocou a maior fuga de capitais da história do Brasil. Dados divulgados nesta quarta-feira (24/6) pelo Banco Central (BC) explicam que os investidores estrangeiros retiraram US$ 31,7 bilhões do mercado brasileiro de títulos e ações só em março, abril e maio deste ano. Por isso, as retiradas somam R$ 50,9 bilhões nos últimos 12 meses; o maior índice da série histórica do BC. BARBOSA, M. US$ 50,9 bilhões saíram do mercado financeiro brasileiro em 12 meses. Correio Braziliense, 24/6/2020. Disponível em: <https://www.correiobraziliense.com.br/app/noticia/economia/2020/06/24/internas_economia,866513/us\u000250-9-bilhoes-sairam-do-mercado-financeiro-brasileiro-em-12-meses.shtml>. Acesso em: 22",
+  "enunciado": "jan. 2021. O principal impacto decorrente da enorme fuga de capitais do Brasil em 2020, descrita na reportagem mencionada anteriormente, foi o(a)",
+  "alt": {
+   "A": "expressiva desvalorização do real brasileiro",
+   "B": "queda das taxas de juros internas",
+   "C": "aumento do preço das ações na Bovespa",
+   "D": "valorização dos ativos brasileiros",
+   "E": "aumento da dívida interna do Tesouro"
+  },
+  "gab": "A",
+  "just": {
+   "A": "Correta: Com a saída de dólares, houve escassez da moeda estrangeira, pressionando o câmbio e desvalorizando o real.",
+   "B": "Incorreta: Embora a Selic tenha sido reduzida em 2020, isso foi decisão de política monetária do Bacen, e não consequência direta da fuga de capitais.",
+   "C": "Incorreta: O impacto foi o oposto: saída de capital estrangeiro pressiona o mercado para queda.",
+   "D": "Incorreta: Houve desvalorização tanto cambial quanto dos ativos financeiros.",
+   "E": "Incorreta: Não é uma consequência direta da fuga de capitais mencionada no texto."
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-36",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Mercado de Câmbio",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 38",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "Aqueles que participam do mercado de câmbio de um país podem ser divididos entre os que produzem divisas e os que cedem divisas. Produzem e cedem divisas, respectivamente, os",
+  "alt": {
+   "A": "exportadores; os turistas estrangeiros.",
+   "B": "importadores; os que fazem transferências para o exterior.",
+   "C": "que recebem transferências do exterior; os que remetem lucro ao exterior.",
+   "D": "tomadores de investimentos quando remetem dividendos ao exterior; os exportadores.",
+   "E": "tomadores de empréstimos quando remetem o principal ao exterior; os importadores."
+  },
+  "gab": "C",
+  "just": {
+   "A": "Incorreta: Exportadores realmente produzem divisas, mas turistas estrangeiros também produzem (e não cedem). Logo, a segunda parte está incorreta.",
+   "B": "Incorreta: Ambos cedem divisas. A pergunta exige um que produza e outro que ceda, respectivamente.",
+   "C": "Correta: Quem recebe transferências do exterior produz divisas. Quem remete lucros ao exterior está cedendo divisas. Esta alternativa está de acordo com Fortuna (2005).",
+   "D": "Incorreta: Remeter dividendos é ceder, não produzir. Exportadores produzem, mas estão mal posicionados na alternativa.",
+   "E": "Incorreta: Ambos são casos de saída de divisas (remessas para o exterior)."
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-37",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Instituições Auxiliares > Estrutura do Sistema Financeiro Nacional > Sociedades Corretoras de Títulos e Valores Mobiliários (SCTVMs) > Mercado Financeiro",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 33",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "No mercado de capitais brasileiro, os principais responsáveis pela intermediação de compra e venda de títulos e valores mobiliários entre investidores e tomadores de recursos são as(os)",
+  "alt": {
+   "A": "corretoras e distribuidoras",
+   "B": "bolsas de valores",
+   "C": "companhias abertas",
+   "D": "empresas de auditoria",
+   "E": "auditores da Comissão de Valores Mobiliários (CVM)"
+  },
+  "gab": "A",
+  "just": {
+   "A": "Correta: São as intermediadoras oficiais do mercado de capitais. Executam operações de compra e venda, conectando os dois lados do mercado.",
+   "B": "Incorreta: A bolsa (como a B3) é o ambiente eletrônico onde as ordens são executadas, mas ela não realiza a intermediação direta com os clientes.",
+   "C": "Incorreta: São empresas que emitem ações ou títulos para captar recursos. São tomadoras, não intermediárias.",
+   "D": "Incorreta: Têm função de fiscalizar e validar demonstrações contábeis, sem papel na intermediação de ativos financeiros.",
+   "E": "Incorreta: Auditores da CVM têm função fiscalizatória e reguladora, e não de intermediação."
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-38",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Operações de Tesouraria > Mercado Bancário",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 35",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "É função precípua da Tesouraria, em um determinado banco,",
+  "alt": {
+   "A": "acompanhar as operações em atraso, visando à instauração do processo de recuperação de crédito.",
+   "B": "estreitar o relacionamento com os clientes do banco.",
+   "C": "fixar as formas de garantias exigidas em função dos tipos de operação de crédito.",
+   "D": "gerenciar os descasamentos existentes entre os fluxos de caixa das captações e as aplicações do banco.",
+   "E": "ativar as atividades de marketing e publicidade do banco."
+  },
+  "gab": "D",
+  "just": {
+   "A": "Incorreta: Essa é função da área de cobrança ou recuperação de crédito, não da Tesouraria.",
+   "B": "Incorreta: É atribuição da área comercial ou de relacionamento.",
+   "C": "Incorreta: Compete à área de crédito ou risco, que define políticas de garantias e limites.",
+   "D": "Correta: Essa é a função essencial da Tesouraria: gerenciar o risco de liquidez e o risco de descasamento entre prazos e volumes.",
+   "E": "Incorreta: Essa é uma função do departamento de marketing."
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-39",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Banco Central do Brasil (BACEN)",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 36",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": "Considere o seguinte trecho de reportagem publicada no jornal Valor Econômico, em 3 de novembro de 2020: O plenário do Senado aprovou, agora há pouco, um projeto que possibilita ao Banco Central substituir as operações compromissadas pelo depósito voluntário remunerado das instituições financeiras. O texto segue agora para a Câmara dos Deputados. TRUFFI, R.; LIMA, V. Senado aprova projeto que permite ao BC usar depósitos voluntários. Valor Econômico, 3/11/2020. Disponível em: <https://valor.globo.com/politica/noticia/2020/11/03/ senado-aprova-projeto-que-permite-ao-bc-utilizar-depositos\u0002voluntarios. ghtml>. Acesso em: 27 jan. 2021.",
+  "enunciado": "O principal argumento em defesa da adoção de depósitos das instituições financeiras, remunerados pelo Banco Central do Brasil (BCB), é que esse mecanismo adicional de política monetária",
+  "alt": {
+   "A": "estimularia a redução das taxas de juros praticadas pelos bancos comerciais.",
+   "B": "teria efeito nulo sobre o crescimento da dívida bruta do Tesouro Nacional.",
+   "C": "teria efeito nulo sobre as despesas financeiras do BCB.",
+   "D": "teria impacto financeiro idêntico ao das operações compromissadas.",
+   "E": "fomentaria o sistema de crédito bancário."
+  },
+  "gab": "B",
+  "just": {
+   "A": "Incorreta: O mecanismo serve para controlar a liquidez e manter a taxa de juros básica, e não para reduzi-la diretamente.",
+   "B": "Correta: Esse é o principal argumento a favor: os depósitos voluntários não envolvem emissão de títulos públicos, ao contrário das operações compromissadas, portanto não aumentam a dívida bruta.",
+   "C": "Incorreta: Ainda há remuneração dos depósitos, ou seja, há custo financeiro.",
+   "D": "Incorreta: O impacto sobre a liquidez pode ser semelhante, mas o impacto fiscal é diferente, pois não afeta a dívida da mesma forma.",
+   "E": "Incorreta: A função do instrumento é esterilizar liquidez, ou seja, retirar dinheiro de circulação, e não incentivar o crédito."
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-40",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Valores Mobiliários > Debêntures",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 32",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "Existem títulos de dívida de longo prazo emitidos por sociedades de ações e destinados, geralmente, ao financiamento de projetos de investimento ou para alongamento do perfil de endividamento das empresas. Tais títulos são",
+  "alt": {
+   "A": "as ações",
+   "B": "as debêntures",
+   "C": "os dividendos",
+   "D": "os Depositary Receipts (DR)",
+   "E": "os Brazilian Depositary Receipts (BDR)"
+  },
+  "gab": "B",
+  "just": {
+   "A": "Incorreta: Ações representam participação no capital social da empresa, e não são títulos de dívida.",
+   "B": "Correta: São títulos de dívida de longo prazo usados por empresas para captar recursos.",
+   "C": "Incorreta: Dividendos são distribuições de lucro aos acionistas, e não são títulos.",
+   "D": "Incorreta: DRs são certificados de ações estrangeiras negociadas em outros países, não são títulos de dívida.",
+   "E": "Incorreta: São certificados de ações emitidas no exterior, negociados no Brasil. Também não são títulos de dívida."
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-41",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Estrutura do Sistema Financeiro Nacional > Comissão de Valores Mobiliários - CVM > Sistema Financeiro Nacional > Instituições Supervisoras",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 34",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "A Comissão de Valores Mobiliários (CVM) foi criada em 07/12/1976, pela Lei nº 6.385/76. A CVM",
+  "alt": {
+   "A": "é um órgão emissor de moeda-papel.",
+   "B": "é vinculada à Casa Civil.",
+   "C": "fornece crédito às instituições.",
+   "D": "é responsável por formular a política de crédito.",
+   "E": "regula mercados da Bolsa de balcão."
+  },
+  "gab": "E",
+  "just": {
+   "A": "Incorreta: Essa é uma função do Banco Central do Brasil (BCB), não da CVM.",
+   "B": "Incorreta: A CVM é vinculada ao Ministério da Fazenda (ou equivalente atual), não à Casa Civil.",
+   "C": "Incorreta: A CVM não é um órgão de fomento ou crédito, apenas de fiscalização e normatização.",
+   "D": "Incorreta: Essa função cabe ao Conselho Monetário Nacional (CMN), com execução pelo Banco Central.",
+   "E": "Correta: A CVM regula e fiscaliza todos os segmentos do mercado de capitais, incluindo a Bolsa de valores e o mercado de balcão."
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-42",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Mercado de capitais",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 39",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "Essencialmente, o mercado de capitais canaliza a poupança da sociedade para suprir as necessidades das empresas por recursos produtivos. Promover o fortalecimento de mercados de capitais locais para que se tornem pilares para o desenvolvimento econômico tem sido um objetivo constante, em praticamente toda a comunidade internacional. A sociedade é beneficiada à medida que o mercado de capitais cumpre aquelas que são suas quatro principais funções:",
+  "alt": {
+   "A": "aumento do consumo imediato, maior propensão ao risco, alocação de recursos em poucos ativos e aumento da autonomia gerencial corporativa.",
+   "B": "desmobilização do investimento, maior aversão ao risco, alocação enviesada de recursos e afrouxamento da rígida disciplina de capital corporativa.",
+   "C": "mobilização da poupança, gestão de riscos, alocação eficiente de recursos e aumento da disciplina corporativa.",
+   "D": "transferência do investimento para o futuro, eliminação dos riscos sistemáticos, construção de carteiras diversificadas e estímulo à governança.",
+   "E": "estabilidade da propensão a consumir, redução do risco assistemático, alocação aleatória de recursos e extinção dos custos de agência."
+  },
+  "gab": "C",
+  "just": {
+   "A": "Incorreta: Cita aumento do consumo imediato e alocação em poucos ativos, o que é o oposto do que o mercado de capitais proporciona.",
+   "B": "Incorreta: Fala em desmobilização do investimento e afrouxamento da disciplina, o que contradiz os efeitos positivos esperados do mercado de capitais.",
+   "C": "Correta: Apresenta exatamente as quatro funções: – Mobilização da poupança – Gestão de riscos – Alocação eficiente de recursos – Aumento da disciplina corporativa",
+   "D": "Incorreta: Apesar de mencionar pontos relevantes (governança, carteiras diversificadas), não contempla com precisão as quatro funções principais exigidas.",
+   "E": "Incorreta: Cita “propensão a consumir” e “alocação aleatória”, que são contrários ao objetivo racional do mercado de capitais."
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-43",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Produtos e Serviços Bancários > Depósitos a prazo",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 35",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "Dentre as escolhas mais populares de investimentos, a caderneta de poupança é uma das opções mais utilizadas pelos brasileiros, sendo considerada um investimento de renda fixa. São também investimentos de renda fixa",
+  "alt": {
+   "A": "as Ações",
+   "B": "as Opções",
+   "C": "as Commodities",
+   "D": "os CDB",
+   "E": "os ETF de Ações"
+  },
+  "gab": "D",
+  "just": {
+   "A": "Incorreta: Ações são de renda variável, pois os rendimentos dependem do desempenho da empresa no mercado.",
+   "B": "Incorreta: Opções são derivativos e pertencem ao mercado de renda variável e de alto risco.",
+   "C": "Incorreta: Commodities (como ouro, petróleo, soja) têm preços que variam com o mercado. São renda variável.",
+   "D": "Correta: Os Certificados de Depósito Bancário (CDBs) são títulos de renda fixa, pois têm rentabilidade definida no momento da aplicação.",
+   "E": "Incorreta: ETFs de ações são fundos que acompanham índices da Bolsa, portanto são de renda variável."
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-44",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Política Cambial > Política Monetária",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 38",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "A revista inglesa The Economist publica periodicamente o famoso Índice do Big Mac, que consiste em avaliar os preços, em dólares, do conhecido sanduíche em diferentes países na economia global. Os resultados são frequentemente replicados pela imprensa internacional, incluindo a brasileira. A metodologia de apuração é simples: com base nas taxas de câmbio nominais das moedas nacionais em relação ao dólar, cotadas num mesmo dia, converte-se o preço do Big Mac avaliado nessas moedas para o seu respectivo valor em dólares. Considerando-se que na edição de 12 de janeiro de 2021, os cálculos da The Economist mostravam que o preço, em dólares, do Big Mac no Brasil estava cerca de 30% mais barato do que o sanduíche similar vendido e cotado, também em dólares, nos Estados Unidos, o resultado indicava que o real brasileiro estava",
+  "alt": {
+   "A": "valorizado em relação ao dólar",
+   "B": "sobrevalorizado em relação ao dólar",
+   "C": "subvalorizado em relação ao dólar",
+   "D": "com alinhamento nominal em relação ao dólar",
+   "E": "na paridade real do poder de compra em relação ao dólar"
+  },
+  "gab": "C",
+  "just": {
+   "A": "Incorreta: Se o produto custa menos no Brasil, o real não está valorizado, e sim desvalorizado.",
+   "B": "Incorreta: O termo \"sobrevalorizado\" significa que o real valeria mais do que deveria, o que não é o caso aqui.",
+   "C": "Correta: O real está valendo menos do que deveria com base na comparação do preço do Big Mac, indicando que está subvalorizado.",
+   "D": "Incorreta: Alinhamento nominal indicaria que o preço do Big Mac seria semelhante nos dois países, o que não ocorre no exemplo.",
+   "E": "Incorreta: Se estivesse em paridade, os preços estariam iguais, mas há uma diferença de 30%."
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-45",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Depósitos à vista (Conta Corrente) > Produtos e Serviços Bancários > Depósitos a prazo",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 39",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "H é correntista da instituição financeira XYZ e mantém com esta instituição relação estável, com movimentação de recursos monetários correspondente a cem salários mínimos por ano. A partir de 2019, sua movimentação anual passou a ser de mil e duzentos salários mínimos, com aportes mensais de cem salários mínimos. A partir das regras apresentadas na Carta-Circular no 4001/2020 do Banco Central do Brasil, nesse caso, as operações devem ser monitoradas como situações relacionadas com operações em espécie, em moeda nacional, com a utilização de contas de",
+  "alt": {
+   "A": "aplicações",
+   "B": "depósitos",
+   "C": "fundos",
+   "D": "garantia",
+   "E": "preferência"
+  },
+  "gab": "B",
+  "just": {
+   "A": "Incorreta: são instrumentos de investimento, e não o tipo de conta que recebe os aportes mencionados.",
+   "B": "Correta: A Circular se refere a movimentações com contas de depósitos, especialmente em espécie, para monitoramento e prevenção de atividades ilícitas.",
+   "C": "Incorreta: são instrumentos de investimento coletivo, não são diretamente relacionados a essa obrigação.",
+   "D": "Incorreta: Não se refere à natureza da operação analisada (não se trata de garantia contratual ou real).",
+   "E": "Incorreta: O termo não se aplica ao contexto técnico da norma."
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-46",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Banco Central do Brasil (BACEN) > Instituições Supervisoras > Papel do Banco Central",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 32",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": "Considere o texto a seguir para responder às questões de nos 32 e 33. A crise econômica causada pela pandemia do novo coronavírus provocou a maior fuga de capitais da história do Brasil. Dados divulgados nesta quarta-feira (24/6) pelo Banco Central (BC) explicam que os investidores estrangeiros retiraram US$ 31,7 bilhões do mercado brasileiro de títulos e ações só em março, abril e maio deste ano. Por isso, as retiradas somam R$ 50,9 bilhões nos últimos 12 meses; o maior índice da série histórica do BC. BARBOSA, M. US$ 50,9 bilhões saíram do mercado financeiro brasileiro em 12 meses. Correio Braziliense, 24/6/2020. Disponível em: <https://www.correiobraziliense.com.br/app/noticia/economia/2020/06/24/internas_economia,866513/us\u000250-9-bilhoes-sairam-do-mercado-financeiro-brasileiro-em-12-meses.shtml>. Acesso em: 22",
+  "enunciado": "jan. 2021. Considerando-se os efeitos sanitários, econômicos e sociais decorrentes da pandemia da Covid-19 na economia global, o principal fator que justifica tamanha fuga de capitais do Brasil no ano passado é o(a)",
+  "alt": {
+   "A": "aumento desenfreado da dívida externa brasileira.",
+   "B": "aumento das taxas de juros no mercado internacional.",
+   "C": "necessidade de recursos, no estrangeiro, para financiar as pesquisas científicas de vacinas contra o coronavírus.",
+   "D": "manipulação das taxas de câmbio nos mercados globais.",
+   "E": "maior percepção de risco, por parte dos estrangeiros, em investir em ativos denominados em moeda brasileira."
+  },
+  "gab": "E",
+  "just": {
+   "A": "Incorreta: A dívida externa não foi o principal fator naquele momento. A fuga de capitais estava mais relacionada ao risco percebido.",
+   "B": "Incorreta: Na verdade, as taxas de juros caíram em todo o mundo para estimular a economia.",
+   "C": "Incorreta: Não há relação direta com a fuga de capitais do Brasil.",
+   "D": "Incorreta: Não houve manipulação cambial, mas sim movimentos naturais do mercado diante da crise.",
+   "E": "Correta: Este foi o fator dominante: com a pandemia, aumentou a aversão ao risco, especialmente com relação a países emergentes."
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-47",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Banco Central do Brasil (BACEN) > Papel do Banco Central",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2021 / Banco do Brasil S.A. BB - BR / Escriturário - Área: Agente Comercial / Questão: 31",
+  "ano": 2021,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "No Brasil, o órgão responsável pela fiscalização do Sistema Financeiro Nacional é o",
+  "alt": {
+   "A": "Conselho Monetário Nacional",
+   "B": "Ministério da Economia",
+   "C": "Banco Central do Brasil",
+   "D": "Banco do Brasil",
+   "E": "Banco Nacional de Desenvolvimento Econômico e Social (BNDES)"
+  },
+  "gab": "C",
+  "just": {
+   "A": "Incorreta: O CMN é o órgão normativo, ou seja, ele define regras, mas não fiscaliza diretamente.",
+   "B": "Incorreta: Tem função de planejamento econômico, mas não fiscaliza o sistema financeiro.",
+   "C": "Correta: É o principal órgão supervisor e fiscalizador do Sistema Financeiro Nacional.",
+   "D": "Incorreta: É uma instituição financeira pública, que atua como operadora, não como fiscalizadora.",
+   "E": "Incorreta: BNDES Errada. Também é um agente financeiro, voltado ao fomento e financiamento de longo prazo, sem função de fiscalização."
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-48",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Noções de Políticas Econômicas > Conselho Monetário Nacional - CMN",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2018 / Banco do Brasil S.A. BB - BR / Escriturário / Questão: 42",
+  "ano": 2018,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "No Brasil, a fixação das diretrizes e normas concernentes às políticas monetária, creditícia e cambial, é da competência do",
+  "alt": {
+   "A": "Ministério do Planejamento, Orçamento e Gestão",
+   "B": "Ministério da Fazenda",
+   "C": "Conselho Monetário Nacional",
+   "D": "Banco Central do Brasil",
+   "E": "Banco do Brasil"
+  },
+  "gab": "C",
+  "just": {
+   "A": "Incorreta: Atua na área orçamentária e de gestão pública, mas não define políticas monetária, cambial ou de crédito.",
+   "B": "Incorreta: Participa do CMN, mas não tem competência isolada para fixar normas dessas políticas.",
+   "C": "Correta: É o órgão legalmente responsável por estabelecer as diretrizes e normas das políticas monetária, cambial e creditícia no Brasil.",
+   "D": "Incorreta: O Banco Central executa as políticas definidas pelo CMN, mas não fixa as diretrizes.",
+   "E": "Incorreta: É uma instituição financeira pública, não possui competência normativa."
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-49",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > BNDES - Banco Nacional de Desenvolvimento Econômico Social",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2018 / Banco do Brasil S.A. BB - BR / Escriturário / Questão: 16",
+  "ano": 2018,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "Desde janeiro de 2018, os novos contratos de empréstimos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), destinados a financiar os investimentos das empresas brasileiras, passaram a ser corrigidos pela",
+  "alt": {
+   "A": "taxa de juros neutra",
+   "B": "London Interbank Offered Rate (LIBOR)",
+   "C": "taxa de longo prazo (TLP)",
+   "D": "taxa de juros de longo prazo (TJLP)",
+   "E": "taxa de juros básica de curto prazo (Selic)"
+  },
+  "gab": "C",
+  "just": {
+   "A": "Incorreta: A taxa de juros neutra é um conceito econômico, não é usada como indexador em contratos do BNDES.",
+   "B": "Incorreta: É uma taxa internacional usada em operações no exterior, não aplicada aos contratos do BNDES no Brasil.",
+   "C": "Correta: Desde janeiro de 2018, os novos contratos de empréstimo do BNDES passaram a ser corrigidos pela TLP, conforme estabelecido pela Lei nº 13.483/2017.",
+   "D": "Incorreta: A TJLP foi substituída pela TLP nos novos contratos a partir de 2018. Ainda pode ser usada em contratos antigos.",
+   "E": "Incorreta: A Selic é a taxa básica da economia, mas não é usada diretamente como indexador dos contratos do BNDES."
+  },
+  "comentario": null,
+  "incompleta": false
+ },
+ {
+  "id": "CG-BANC-50",
+  "source": "cesgranrio400",
+  "disc": "BANC",
+  "assunto": "Conhecimentos Bancários > Mercado de Câmbio > Política Cambial",
+  "fonte": "Fonte: Fundação CESGRANRIO - CESGRANRIO 2018 / Banco do Brasil S.A. BB - BR / Escriturário / Questão: 43",
+  "ano": 2018,
+  "type": "mc",
+  "texto_base": null,
+  "enunciado": "Em países que adotam o regime de câmbio flutuante, as mudanças diárias observadas nas taxas de câmbio estão relacionadas a diversos fatores. Considerando-se, no entanto, exclusivamente, a matéria jornalística, o principal fator que explica a desvalorização do real brasileiro no movimento diário do mercado de câmbio descrito no texto foi a(o)",
+  "alt": {
+   "A": "aumento da oferta de divisas no mercado de câmbio",
+   "B": "forte intervenção do Banco Central do Brasil no mercado de câmbio",
+   "C": "situação política corrente no Brasil",
+   "D": "piora das condições macroeconômicas no Brasil",
+   "E": "incerteza futura e maior percepção de risco por parte dos investidores"
+  },
+  "gab": "E",
+  "just": {
+   "A": "Incorreta: A desvalorização do real ocorre com redução de oferta de dólares (não aumento), ou aumento da demanda por dólares.",
+   "B": "Incorreta: O texto não menciona nenhuma atuação do Bacen, e sim um movimento do mercado.",
+   "C": "Incorreta: A causa apontada é internacional, ligada à política comercial dos EUA, e não à política interna brasileira.",
+   "D": "Incorreta: O texto trata de um movimento conjuntural global, e não cita deterioração econômica específica no Brasil.",
+   "E": "Correta: A incerteza quanto à política comercial americana elevou o risco percebido nos países emergentes, levando à desvalorização de suas moedas, como o real."
+  },
+  "comentario": null,
+  "incompleta": false
+ }
+]
