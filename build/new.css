@@ -190,3 +190,6 @@ svg text{fill:var(--muted);font-family:var(--sans);font-size:11px}
 .rd-ai p,.rd-ai li{font-family:var(--serif);font-size:16.5px;line-height:1.65}
 .rd-ai h3{margin:14px 0 6px;font-size:14px}
 .plan.mat li{padding:12px 0;gap:12px}
+
+/* ---- relato do dia ---- */
+textarea,select{max-width:70ch}

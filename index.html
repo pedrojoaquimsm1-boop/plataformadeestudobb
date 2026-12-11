@@ -3,9 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="auth.css">
+<script>window.PJ_GATED=true</script>
+<script src="env.js"></script>
 <style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;padding:max(16px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}</style>
 </head>
-<body>
+<body class="gated">
+<div id="auth-root" hidden></div>
 <title>PJ Study Flow</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -203,6 +207,9 @@ svg text{fill:var(--muted);font-family:var(--sans);font-size:11px}
 .rd-ai p,.rd-ai li{font-family:var(--serif);font-size:16.5px;line-height:1.65}
 .rd-ai h3{margin:14px 0 6px;font-size:14px}
 .plan.mat li{padding:12px 0;gap:12px}
+
+/* ---- relato do dia ---- */
+textarea,select{max-width:70ch}
 </style>
 
 <div class="app">
@@ -211,6 +218,7 @@ svg text{fill:var(--muted);font-family:var(--sans);font-size:11px}
     <div class="sync" id="sync" aria-live="polite"><i></i><span>Carregando…</span></div>
     <button class="chip-btn" id="streakChip" data-act="go" data-v="home" title="Ofensiva"></button>
     <button class="mini-av" id="miniAv" data-act="go" data-v="perfil" aria-label="Perfil"></button>
+    <button class="btn sm ghost" id="logoutBtn" data-act="logout" hidden>Sair</button>
   </header>
   <main id="view"></main>
 </div>
@@ -219,7 +227,7 @@ svg text{fill:var(--muted);font-family:var(--sans);font-size:11px}
 <div id="toastRoot"></div>
 
 <script>
-(function(){
+window.PJ_START=function(){
 "use strict";
 /* ============================ DADOS DO EDITAL ============================ */
 const SUBJ={
@@ -410,17 +418,21 @@ const ICONS={
 /* ============================ ESTADO ============================ */
 const DEV=uid();
 function defaults(){return{v:1,_rev:0,_dev:'',profile:{name:'PJ',photo:null,goal:120},settings:{sound:false,srs:true,timedErr:true,qsec:180},
- qsessions:[],journal:[],aiJust:{},aiQs:[],rd:{},aiTh:{},
+ qsessions:[],journal:[],aiJust:{},aiQs:[],rd:{},aiTh:{},daily:{},dailyAI:{},
  topics:{},sessions:[],qlog:[],reviews:[],errors:[],routine:{},cycle:{idx:0},
  streak:{count:0,last:null,freezes:0,best:0},xp:0,ach:{},favs:[],checkin:null,decoders:0}}
+const AU=window.PJ_AUTH||null,NS=AU?AU.uid.slice(0,14)+'_':'';
+const K=n=>'pjsf_'+NS+n;
+if(AU){try{['state','att'].forEach(n=>{if(localStorage.getItem(K(n))==null&&localStorage.getItem('pjsf_'+n)!=null)localStorage.setItem(K(n),localStorage.getItem('pjsf_'+n))})}catch(e){}}
 let S=defaults();
 let A=null; // sessão ativa (somente local)
 let F=null; // modo 5 minutos
 let view='home',subView={},openSubj={};
 try{const t=localStorage.getItem('pjsf_theme');if(t)document.documentElement.setAttribute('data-theme',t);else document.documentElement.setAttribute('data-theme','dark')}catch(e){document.documentElement.setAttribute('data-theme','dark')}
 function merge(o){const d=defaults();return Object.assign(d,o||{},{profile:Object.assign(d.profile,(o&&o.profile)||{}),settings:Object.assign(d.settings,(o&&o.settings)||{}),streak:Object.assign(d.streak,(o&&o.streak)||{})})}
-try{const raw=localStorage.getItem('pjsf_state');if(raw)S=merge(JSON.parse(raw))}catch(e){}
-try{const raw=localStorage.getItem('pjsf_active');if(raw){A=JSON.parse(raw);if(A&&A.running){A.running=false}}}catch(e){A=null}
+try{const raw=localStorage.getItem(K('state'));if(raw)S=merge(JSON.parse(raw))}catch(e){}
+try{const raw=localStorage.getItem(K('active'));if(raw){A=JSON.parse(raw);if(A&&A.running){A.running=false}}}catch(e){A=null}
+if(AU){if(!S.profile.name||S.profile.name==='PJ'){const nm=(AU.name||AU.email||'').split(/[\s@]/)[0];if(nm)S.profile.name=nm.charAt(0).toUpperCase()+nm.slice(1,24)}if(!S.profile.photo&&AU.photo&&false)S.profile.photo=AU.photo}
 const T=id=>S.topics[id]||(S.topics[id]={status:'nao',q:0,hit:0,notes:'',studied:null});
 const pct=(h,q)=>q?Math.round(h*100/q):null;
 
@@ -428,8 +440,8 @@ const pct=(h,q)=>q?Math.round(h*100/q):null;
 let db=null,ref=null,saving=false,again=false,cloudTimer=null,syncState='load';
 function setSync(st){syncState=st;const el=$('#sync');if(!el)return;el.className='sync '+(st==='saving'?'saving':st==='err'?'err':st==='local'?'local':'');
  const full={ok:'Salvo e sincronizado',saving:'Salvando…',err:'Erro ao sincronizar',local:'Salvo só neste aparelho',load:'Conectando…'}[st];const sh={ok:'Salvo',saving:'Salvando',err:'Erro',local:'Local',load:'…'}[st];el.title=full;el.querySelector('span').innerHTML='<span class="lg">'+full+'</span><span class="sm">'+sh+'</span>'}
-function saveLocal(){try{localStorage.setItem('pjsf_state',JSON.stringify(S))}catch(e){}}
-function saveActive(){try{if(A)localStorage.setItem('pjsf_active',JSON.stringify(A));else localStorage.removeItem('pjsf_active')}catch(e){}}
+function saveLocal(){try{localStorage.setItem(K('state'),JSON.stringify(S))}catch(e){}}
+function saveActive(){try{if(A)localStorage.setItem(K('active'),JSON.stringify(A));else localStorage.removeItem(K('active'))}catch(e){}}
 function commit(noRender){S._rev=Date.now();S._dev=DEV;saveLocal();if(ref){setSync('saving');clearTimeout(cloudTimer);cloudTimer=setTimeout(pushCloud,700)}else setSync(syncState==='load'?'load':'local');if(!noRender)render()}
 async function pushCloud(){if(!ref)return;if(saving){again=true;return}saving=true;
  try{if(JSON.stringify(S).length>225000){S.qlog=S.qlog.slice(-500);if(JSON.stringify(S).length>225000)S.sessions=S.sessions.slice(-300)}}catch(e){}
@@ -437,11 +449,14 @@ async function pushCloud(){if(!ref)return;if(saving){again=true;return}saving=tr
  saving=false;if(again){again=false;pushCloud()}}
 async function initCloud(){
  try{
+  if(AU&&AU.ref){ref=AU.ref}
+  else{
   const cl=window.claude;if(!cl||!cl.use){setSync('local');return}
   db=await cl.use('db');const user=await cl.use('user');
   const id=user&&await user.id();
   if(!db||!id){setSync('local');return}
-  ref=db.doc('data/users/'+id+'/pjstudy');subscribeAttempts();
+  ref=db.doc('data/users/'+id+'/pjstudy')}
+  subscribeAttempts();
   let first=true;
   const timeout=setTimeout(()=>{if(first&&syncState==='load')setSync('local')},10000);
   ref.onSnapshot(snap=>{
@@ -606,7 +621,7 @@ function vHome(){
    ${pl.low?'<p class="tiny muted">Energia baixa ou 50 min: revisão e matérias leves. Cálculo e textos longos ficam para sessões mais longas.</p>':''}</div>`:''}
   <div class="stack" style="gap:12px"><button class="btn go" data-act="start" ${ready?'':'disabled'}>Iniciar sessão</button>
    <div class="row between"><button class="btn ghost sm" data-act="five">Só 5 minutos</button>
-    <span class="row">${dr?`<button class="link warn" data-act="go" data-v="rev">${dr} ${dr===1?'revisão':'revisões'} hoje</button>`:''}${pe?`<button class="link" data-act="go" data-v="erros">${pe} ${pe===1?'erro':'erros'} para rever</button>`:''}</span></div></div>
+    <span class="row">${dr?`<button class="link warn" data-act="go" data-v="rev">${dr} ${dr===1?'revisão':'revisões'} hoje</button>`:''}${!(S.daily&&S.daily[today]&&(S.daily[today].mood||S.daily[today].went))&&mins>0?`<button class="link" data-act="rel-open">Relato do dia</button>`:''}${openDoubts().length?`<button class="link" data-act="rel-open">${openDoubts().length} ${openDoubts().length===1?'dúvida':'dúvidas'}</button>`:''}${pe?`<button class="link" data-act="go" data-v="erros">${pe} ${pe===1?'erro':'erros'} para rever</button>`:''}</span></div></div>
  </section>
  ${pl?materialHTML(pl.plan):''}
 
@@ -708,7 +723,11 @@ function vQuiz(list){
    <div class="row"><button class="btn primary" data-act="quizAns" data-k="ok">Já domino</button><button class="btn" data-act="quizAns" data-k="again">Revisar de novo</button></div>`
    :`<div class="row"><button class="btn primary" data-act="quizShow">Revelar correção</button><button class="btn" data-act="stuck" data-err="${e.id}">Travei nessa questão</button></div>`}</section>`}
 
+function rtSwitch(k){return `<div class="seg" role="group" aria-label="Seção" style="align-self:flex-start">${[['hab','Hábitos'],['rel','Relato do dia']].map(([a,l])=>`<button data-act="rt" data-k="${a}" aria-pressed="${k===a}">${l}</button>`).join('')}</div>`}
 function vRotina(){
+ if((subView.rt||'hab')==='rel')return rtSwitch('rel')+vRelato();
+ return rtSwitch('hab')+vHabitos()}
+function vHabitos(){
  const today=ymd();const r=S.routine[today]||{};
  const week=Math.floor(diffDays('2024-01-01',today)/7);
  const habits=[['sono','Sono adequado','7 a 9 horas na noite passada'],['pausa','Pausa sem celular','10 minutos longe da tela'],['revisao','Revisão do dia concluída','Revisões vencidas feitas'],];
@@ -778,6 +797,7 @@ function vPerfil(){
  <section class="card stack"><h3>Backup e dados</h3><p class="small muted">Tudo é salvo automaticamente na nuvem e sincroniza entre aparelhos quando você abre este link logado na mesma conta. Você também pode exportar um backup em JSON.</p>
   <div class="row"><button class="btn" data-act="export">Exportar JSON</button><label class="btn" style="cursor:pointer">Importar JSON<input id="impIn" type="file" accept="application/json,.json" hidden></label></div>
   <p class="tiny muted">Estado: ${({ok:'salvo e sincronizado',saving:'salvando',err:'erro de sincronização, dados seguros neste aparelho',local:'sem nuvem nesta sessão, dados guardados neste aparelho',load:'conectando'})[syncState]}.</p></section>
+ ${AU?`<section class="card stack"><h3>Conta</h3><p class="small muted">${esc(AU.name||'Aluno')} · ${esc(AU.email)}</p><button class="btn" data-act="logout">Sair da conta</button></section>`:''}
  <section class="card stack"><h3>Versículos favoritos</h3>${favs.length?favs.map(v=>`<div class="verse"><q class="small">${esc(v[1])}</q><span class="ref">${esc(v[0])}</span></div>`).join(''):'<p class="muted small">Toque em Favoritar na tela inicial para guardar aqui.</p>'}</section>
  <section class="card stack"><h3>Zona de cuidado</h3><button class="btn danger" data-act="reset">Apagar todo o progresso</button></section>`}
 
@@ -941,6 +961,15 @@ document.addEventListener('click',ev=>{
  case 'export':exportJSON();break;
  case 'reset':modal(`<h2>Apagar tudo?</h2><p class="muted small">Isso remove horas, tópicos, erros, revisões e XP, neste e nos outros aparelhos. Exporte um backup antes.</p><div class="row"><button class="btn danger" data-act="resetOk">Apagar tudo</button><button class="btn ghost" data-act="close">Cancelar</button></div>`);break;
  case 'resetOk':{const keep=S.profile;S=defaults();S.profile=keep;A=null;saveActive();closeModal();commit();toast('Progresso apagado');break}
+ case 'logout':if(AU&&AU.signOut){try{localStorage.removeItem(K('active'))}catch(e){}AU.signOut()}break;
+ case 'rt':subView.rt=d.k;render();window.scrollTo(0,0);break;
+ case 'rel-open':READ=null;view='rotina';subView={rt:'rel'};render();window.scrollTo(0,0);break;
+ case 'rel-day':subView.rd=d.d===ymd()?null:d.d;render();window.scrollTo(0,0);break;
+ case 'rel-mood':{const k=subView.rd||ymd(),e=dayEntry(k);e.mood=+d.k;relSaved(e,k);commit();break}
+ case 'dbt-add':{const t=($('#dbtIn').value||'').trim();if(!t){toast('Escreva a dúvida');break}const e=dayEntry(d.d);e.doubts.push({id:uid(),t,topic:$('#dbtTopic').value||null,done:false});relSaved(e,d.d);commit();toast('Dúvida registrada');break}
+ case 'dbt-tg':{const e=S.daily[d.d];const x=e&&e.doubts.find(z=>z.id===d.id);if(x){x.done=!x.done;commit();toast('Dúvida marcada como resolvida')}break}
+ case 'dbt-del':{const e=S.daily[d.d];if(e){e.doubts=e.doubts.filter(z=>z.id!==d.id);commit()}break}
+ case 'rel-ai':aiWeek();break;
  default:if(act.indexOf('bk-')===0)bankAct(act,d);
  }
 });
@@ -952,6 +981,7 @@ document.addEventListener('change',ev=>{
  if(el.dataset&&el.dataset.actChange==='ef-s'){subView.ef=Object.assign({},subView.ef,{s:el.value});subView.quiz=null;render();return}
  if(el.dataset&&el.dataset.actChange==='ef-t'){subView.ef=Object.assign({},subView.ef,{t:el.value});subView.quiz=null;render();return}
  if(el.id==='notes'){T(el.dataset.id).notes=el.value;commit(true);return}
+ if(el.dataset&&el.dataset.dr){const k=subView.rd||ymd(),e=dayEntry(k);e[el.dataset.dr]=el.value.trim();relSaved(e,k);commit(true);return}
  if(el.id==='photoIn'&&el.files[0]){const fr=new FileReader();fr.onload=()=>{const im=new Image();im.onload=()=>{const c=document.createElement('canvas');c.width=c.height=160;const x=c.getContext('2d');const s=Math.min(im.width,im.height);x.drawImage(im,(im.width-s)/2,(im.height-s)/2,s,s,0,0,160,160);S.profile.photo=c.toDataURL('image/jpeg',.8);commit();toast('Foto atualizada')};im.src=fr.result};fr.readAsDataURL(el.files[0]);return}
  if(el.id==='impIn'&&el.files[0]){const fr=new FileReader();fr.onload=()=>{try{const n=merge(JSON.parse(fr.result));S=n;commit();toast('Backup importado')}catch(e){toast('Arquivo inválido')}};fr.readAsText(el.files[0]);return}
 });
@@ -973,11 +1003,69 @@ function render(){
  const dr=dueReviews().length;
  $('#nav .in').innerHTML=TABS.map(t=>`<button data-act="go" data-v="${t[0]}" ${view===t[0]?'aria-current="page"':''}>${ic(ICONS[t[2]])}<span>${t[1]}</span>${t[0]==='rev'&&dr?`<span class="badge">${dr}</span>`:''}</button>`).join('');
  $('#streakChip').innerHTML=flameSVG(streakAlive())+'<b>'+S.streak.count+'</b>';
- const p=S.profile;$('#miniAv').innerHTML=p.photo?`<img src="${p.photo}" alt="" style="width:100%;height:100%;object-fit:cover">`:esc((p.name||'PJ').slice(0,2).toUpperCase());
+ const p=S.profile;if(AU){$('#logoutBtn').hidden=false;$('#miniAv').title=(AU.name||'')+' '+(AU.email||'')}$('#miniAv').innerHTML=p.photo?`<img src="${p.photo}" alt="" style="width:100%;height:100%;object-fit:cover">`:esc((p.name||'PJ').slice(0,2).toUpperCase());
  setSync(syncState);
  window.scrollTo(0,sc);
 }
 
+
+/* ============================ RELATO DO DIA ============================ */
+const DAYMOODS=['Muito difícil','Pesado','Regular','Bom','Muito bom'];
+function dayStats(d){
+ const ss=S.sessions.filter(x=>x.date===d),min=ss.reduce((a,x)=>a+x.min,0);
+ const t0=new Date(d+'T00:00:00').getTime(),t1=t0+864e5,at=AT.filter(a=>a.t>=t0&&a.t<t1);
+ const topics=[...new Set(ss.map(x=>x.topic).filter(Boolean))];
+ return {min,q:at.length,hit:at.reduce((a,x)=>a+x.k,0),topics}}
+const dayLabel=d=>{const t=ymd(),n=diffDays(d,t);const [y,m,dd]=d.split('-');const wd=['dom','seg','ter','qua','qui','sex','sáb'][new Date(+y,+m-1,+dd).getDay()];return (n===0?'Hoje':n===1?'Ontem':wd)+' · '+dd+'/'+m}
+function openDoubts(){const out=[];Object.keys(S.daily||{}).sort().reverse().forEach(d=>(S.daily[d].doubts||[]).forEach(x=>{if(!x.done)out.push(Object.assign({date:d},x))}));return out}
+function vRelato(){
+ const d=subView.rd||ymd(),e=(S.daily||{})[d]||{},st=dayStats(d),today=ymd();
+ const prev=addDays(d,-1),next=addDays(d,1);
+ const doubts=e.doubts||[];
+ const od=openDoubts(),byTopic={};od.forEach(x=>{if(x.topic)byTopic[x.topic]=(byTopic[x.topic]||0)+1});
+ const topTopics=Object.entries(byTopic).sort((a,b)=>b[1]-a[1]).slice(0,3);
+ const last7=[];for(let i=6;i>=0;i--){const k=addDays(today,-i);if(S.daily[k]&&S.daily[k].mood)last7.push(S.daily[k].mood)}
+ const avg=last7.length?(last7.reduce((a,b)=>a+b,0)/last7.length).toFixed(1).replace('.',','):null;
+ const hist=Object.keys(S.daily).filter(k=>k!==d&&(S.daily[k].went||S.daily[k].felt||S.daily[k].improve||(S.daily[k].doubts||[]).length)).sort().reverse().slice(0,10);
+ const wk=wkKey(new Date(d+'T12:00:00').getTime()),ai=(S.dailyAI||{})[wk];
+ const opts=['<option value="">Sem tópico</option>'].concat(Object.keys(SUBJ).map(k=>`<optgroup label="${esc(SUBJ[k].n)}">${TOPICS.filter(t=>t.subj===k).map(t=>`<option value="${t.id}">${esc(t.title.slice(0,64))}</option>`).join('')}</optgroup>`)).join('');
+ return `
+ <section class="card stack" style="gap:18px">
+  <div class="row between"><button class="btn sm ghost" data-act="rel-day" data-d="${prev}" aria-label="Dia anterior">←</button>
+   <div style="text-align:center"><h2 style="margin:0">${dayLabel(d)}</h2><div class="small muted">Relato do estudo</div></div>
+   <button class="btn sm ghost" data-act="rel-day" data-d="${next}" ${d>=today?'disabled':''} aria-label="Próximo dia">→</button></div>
+  <p class="small muted" style="margin:0">${st.min?fmtMin(st.min)+' líquidos':'Nenhum bloco registrado'}${st.q?' · '+st.q+' questões, '+Math.round(st.hit*100/st.q)+'% de acerto':''}${st.topics.length?' · '+st.topics.slice(0,3).map(t=>esc(TMAP[t]?TMAP[t].title.split(':')[0]:t)).join(', '):''}</p>
+  <div class="stack" style="gap:8px"><span class="label">Como foi o dia de estudo</span>
+   <div class="seg" role="group" aria-label="Como foi o dia" style="flex-wrap:wrap">${DAYMOODS.map((l,i)=>`<button data-act="rel-mood" data-k="${i+1}" aria-pressed="${e.mood===i+1}">${l}</button>`).join('')}</div></div>
+  <label class="f">O que eu estudei e como foi<textarea data-dr="went" rows="3" maxlength="1200" placeholder="Foco, ritmo, o que rendeu e o que travou">${esc(e.went||'')}</textarea></label>
+  <label class="f">O que achei (do conteúdo, do método, de mim)<textarea data-dr="felt" rows="3" maxlength="1200" placeholder="Impressões sinceras, sem filtro">${esc(e.felt||'')}</textarea></label>
+  <div class="stack" style="gap:10px"><span class="label">Dúvidas que ficaram</span>
+   ${doubts.length?`<ul class="plan">${doubts.map(x=>`<li style="justify-content:space-between;align-items:flex-start;gap:12px"><span style="min-width:0">${esc(x.t)}${x.topic&&TMAP[x.topic]?`<br><span class="tiny muted">${esc(tlabel(x.topic))}</span>`:''}</span><button class="link" data-act="dbt-del" data-d="${d}" data-id="${x.id}">Remover</button></li>`).join('')}</ul>`:'<p class="small muted" style="margin:0">Nenhuma dúvida registrada neste dia.</p>'}
+   <div class="stack" style="gap:8px"><textarea id="dbtIn" rows="2" maxlength="400" placeholder="Escreva uma dúvida, com suas palavras" aria-label="Nova dúvida"></textarea>
+   <select id="dbtTopic" aria-label="Tópico da dúvida">${opts}</select>
+   <button class="btn sm" data-act="dbt-add" data-d="${d}">Adicionar dúvida</button></div></div>
+  <label class="f">Como posso melhorar<textarea data-dr="improve" rows="3" maxlength="1200" placeholder="Uma mudança concreta para o próximo estudo">${esc(e.improve||'')}</textarea></label>
+  <label class="f">Primeira ação de amanhã<input type="text" data-dr="next" maxlength="140" value="${esc(e.next||'')}" placeholder="Ex.: 10 questões de Bancários antes do café"></label>
+ </section>
+ ${od.length?`<section class="card stack"><div class="row between"><h3>Dúvidas em aberto</h3><span class="tiny muted">${od.length}</span></div>
+  <ul class="plan">${od.slice(0,12).map(x=>`<li style="justify-content:space-between;align-items:flex-start;gap:12px"><span style="min-width:0">${esc(x.t)}<br><span class="tiny muted">${dayLabel(x.date)}${x.topic&&TMAP[x.topic]?' · '+esc(tlabel(x.topic)):''}</span></span>
+   <span class="row" style="gap:6px;flex-shrink:0">${x.topic&&TMAP[x.topic]?`<button class="btn sm ghost" data-act="th-open" data-id="${x.topic}">Teoria</button>`:''}<button class="btn sm" data-act="dbt-tg" data-d="${x.date}" data-id="${x.id}">Resolvida</button></span></li>`).join('')}</ul></section>`:''}
+ <section class="card stack"><h3>Esta semana</h3>
+  <div class="split"><div><div class="big">${avg||'-'}</div><div class="small muted">Humor médio, 7 dias</div></div>
+   <div class="vr"><div class="big">${Object.keys(S.daily).filter(k=>diffDays(k,today)<7&&diffDays(k,today)>=0).length}</div><div class="small muted">Relatos nos últimos 7 dias</div></div></div>
+  ${topTopics.length?`<p class="small" style="margin:0">Tópicos com mais dúvidas abertas: ${topTopics.map(([t,n])=>esc(TMAP[t]?TMAP[t].title.split(':')[0]:t)+' ('+n+')').join(', ')}.</p>`:''}
+  ${ai?`<div class="rd-ai"><span class="label">Análise por IA · semana ${esc(wk.split('-W')[1])}</span>${aiThHTML(ai.t)}</div>`:''}
+  <button class="btn sm" data-act="rel-ai" ${AI_OK&&!aiBusy&&last7.length?'':'disabled'}>${aiBusy?'Analisando…':ai?'Analisar de novo (IA)':'Analisar minha semana (IA)'}</button></section>
+ ${hist.length?`<section class="card stack"><h3>Relatos anteriores</h3><ul class="plan">${hist.map(k=>{const x=S.daily[k];const snip=(x.went||x.felt||x.improve||'').slice(0,90);return `<li style="justify-content:space-between;gap:12px"><span style="min-width:0"><b>${dayLabel(k)}</b>${x.mood?' · '+DAYMOODS[x.mood-1]:''}<br><span class="tiny muted">${esc(snip)}${snip.length>=90?'…':''}</span></span><button class="link" data-act="rel-day" data-d="${k}">Abrir</button></li>`}).join('')}</ul></section>`:''}`}
+function dayEntry(d){S.daily=S.daily||{};const first=!S.daily[d];const e=S.daily[d]||(S.daily[d]={doubts:[]});if(!e.doubts)e.doubts=[];e._first=first;return e}
+function relSaved(e,d){if(e._first&&(e.mood||e.went||e.felt||e.improve||e.next||(e.doubts||[]).length)){delete e._first;e.ts=Date.now();addXP(5);checkAch()}else delete e._first}
+async function aiWeek(){if(aiBusy)return;aiBusy=true;render();
+ try{const sm=await window.claude.use('sample');const today=ymd(),rows=[];
+  for(let i=6;i>=0;i--){const k=addDays(today,-i),x=S.daily[k];if(!x)continue;const st=dayStats(k);rows.push(k+' | humor '+(x.mood||'-')+'/5 | '+fmtMin(st.min)+', '+st.q+' questões | foi: '+(x.went||'')+' | achei: '+(x.felt||'')+' | dúvidas: '+(x.doubts||[]).map(z=>z.t).join('; ')+' | melhorar: '+(x.improve||''))}
+  const r=await sm('Você é mentor de estudos de um candidato a Escriturário do Banco do Brasil (Cesgranrio) com perfil TDAH. Leia os relatos da semana e responda em português, sem rodeios, com: 1) um padrão que você notou (1 frase), 2) 3 ajustes práticos para a próxima semana, em marcadores curtos, 3) uma dúvida recorrente que merece prioridade. Máximo 120 palavras. Relatos:\n'+rows.join('\n'));
+  S.dailyAI=S.dailyAI||{};S.dailyAI[wkKey(Date.now())]={t:String(r.text||'').slice(0,1500)};commit(true)}
+ catch(e){toast('Não foi possível analisar agora')}
+ aiBusy=false;render()}
 /* ============================ TEORIA (APOSTILA) ============================ */
 let TH=null,TH_STATE='idle',READ=null;
 async function loadTheory(){if(TH_STATE!=='idle')return;TH_STATE='load';
@@ -1044,7 +1132,7 @@ const MOODS=[['confiante','Confiante / Fluindo'],['cansado','Cansado'],['frustra
 const WHY=[['teoria','Não sabia a teoria'],['atencao','Falta de atenção / li rápido'],['pegadinha','Caí na pegadinha']];
 const MODE_L={fechamento:'Sessão de fechamento',erros:'Simulado de erros',micro:'Micro-simulado crítico',livre:'Prática livre'};
 const DIFF_L={facil:'Fácil',medio:'Médio',dificil:'Difícil'};
-let AT=[];try{AT=JSON.parse(localStorage.getItem('pjsf_att')||'[]')}catch(e){AT=[]}
+let AT=[];try{AT=JSON.parse(localStorage.getItem(K('att'))||'[]')}catch(e){AT=[]}
 const allQ=()=>QB.concat(S.aiQs||[]);
 const qget=id=>QMAP[id]||(S.aiQs||[]).find(q=>q.id===id);
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -1052,7 +1140,7 @@ const tlabel=id=>{if(!TMAP[id])return id;const t=TMAP[id].title.split(':')[0];re
 const stripPre=s=>String(s||'').replace(/^(Correta|Incorreta)\s*[:.\-–—]\s*/i,'');
 const wkKey=ts=>{const d=new Date(ts);const t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()));const day=t.getUTCDay()||7;t.setUTCDate(t.getUTCDate()+4-day);const y=t.getUTCFullYear();const w=Math.ceil(((t-Date.UTC(y,0,1))/864e5+1)/7);return y+'-W'+String(w).padStart(2,'0')};
 let dirtyWeeks=new Set(),attTimer=null,attSaving=false;
-function saveAT(){try{localStorage.setItem('pjsf_att',JSON.stringify(AT))}catch(e){}}
+function saveAT(){try{localStorage.setItem(K('att'),JSON.stringify(AT))}catch(e){}}
 function addAttempt(a){AT.push(a);saveAT();dirtyWeeks.add(wkKey(a.t));schedPushAT()}
 function schedPushAT(){clearTimeout(attTimer);attTimer=setTimeout(pushAT,700)}
 async function pushAT(){if(!ref)return;if(attSaving){attTimer=setTimeout(pushAT,500);return}attSaving=true;
@@ -1068,7 +1156,7 @@ function subscribeAttempts(){
 async function loadBank(){
  try{const r=await fetch('questions.json');if(!r.ok)throw new Error(r.status);QB=await r.json();QB.forEach(q=>QMAP[q.id]=q);QB_STATE='ok'}catch(e){QB_STATE='err'}
  if(view==='banco'||view==='painel')render()}
-async function probeAI(){try{const sm=await window.claude.use('sample');AI_OK=!!sm}catch(e){AI_OK=false}}
+async function probeAI(){try{const sm=await (window.claude?window.claude.use('sample'):null);AI_OK=!!sm}catch(e){AI_OK=false}}
 
 /* ----- estado derivado por questão (repetição espaçada) ----- */
 function qstates(){const m={};AT.forEach(a=>{let s=m[a.q];if(!s)s=m[a.q]={n:0,hits:0,wrong:0,last:null,lastT:0,loop:false,stage:0,due:0,mastered:false};
@@ -1269,8 +1357,10 @@ function bankKey(ev){if(!RUN||RUN.stage!=='q'||view!=='banco'||$('#modalRoot').c
  if(RUN.rev)return;let k=ev.key.toUpperCase();if(q.type==='ce')k=k==='C'?'A':k==='E'?'B':'';if(k&&q.alt[k]){RUN.sel=k;render()}}
 
 render();initCloud();loadBank();loadTheory();probeAI();
-})();
+};
+if(!window.PJ_GATED)window.PJ_START();
 </script>
 
+<script type="module" src="auth.js"></script>
 </body>
 </html>
