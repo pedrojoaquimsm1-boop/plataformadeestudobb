@@ -1,69 +1,46 @@
-// Autenticação (Firebase Auth) + sincronização (Firestore) para a versão hospedada.
-// Sem configuração (env.js vazio): o app abre em modo local, sem login.
-const ENV = window.__ENV || {};
-const V = '10.14.1', CDN = 'https://www.gstatic.com/firebasejs/' + V + '/';
-try { document.documentElement.setAttribute('data-theme', localStorage.getItem('pjsf_theme') || 'dark'); } catch (e) { document.documentElement.setAttribute('data-theme', 'dark'); }
-const root = document.getElementById('auth-root');
-const start = () => { document.body.classList.remove('gated'); root.hidden = true; window.PJ_START(); };
-
-const ERR = {
-  'auth/invalid-credential': 'E-mail ou senha inválidos.',
-  'auth/wrong-password': 'E-mail ou senha inválidos.',
-  'auth/user-not-found': 'E-mail ou senha inválidos.',
-  'auth/invalid-email': 'Digite um e-mail válido.',
-  'auth/email-already-in-use': 'Este e-mail já está em uso. Tente entrar ou recuperar a senha.',
-  'auth/weak-password': 'Senha muito fraca. Use pelo menos 6 caracteres.',
-  'auth/too-many-requests': 'Muitas tentativas. Aguarde alguns minutos e tente de novo.',
-  'auth/network-request-failed': 'Sem conexão com a internet. Verifique e tente de novo.',
-  'auth/user-disabled': 'Esta conta foi desativada.',
-  'auth/popup-closed-by-user': 'Login com Google cancelado.',
-  'auth/cancelled-popup-request': 'Login com Google cancelado.',
-  'auth/popup-blocked': 'O navegador bloqueou a janela do Google. Libere pop-ups e tente de novo.',
-  'auth/operation-not-allowed': 'Este método de login não está habilitado no Firebase.',
-  'auth/unauthorized-domain': 'Este endereço não está autorizado no Firebase (Authentication > Configurações > Domínios autorizados).',
-};
-const msg = e => ERR[e && e.code] || 'Não foi possível concluir. Tente novamente.';
-const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const okEmail = v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
-
-async function main() {
-  if (!ENV.FIREBASE_API_KEY || !ENV.FIREBASE_PROJECT_ID) { console.warn('Firebase não configurado: modo local, sem login.'); return start(); }
-  root.hidden = false; root.innerHTML = '<div class="au"><span class="brand-l">PJ STUDY FLOW</span><p class="sub" role="status">Carregando…</p></div>';
-  let fb;
-  try {
-    const [app, auth, fs] = await Promise.all([import(CDN + 'firebase-app.js'), import(CDN + 'firebase-auth.js'), import(CDN + 'firebase-firestore.js')]);
-    fb = { app, auth, fs };
-  } catch (e) { root.innerHTML = '<div class="au"><span class="brand-l">PJ STUDY FLOW</span><div class="msg err">Não consegui carregar o serviço de login. Verifique a internet e recarregue a página.</div></div>'; return; }
-  const a = fb.auth, f = fb.fs;
-  const app = fb.app.initializeApp({ apiKey: ENV.FIREBASE_API_KEY, authDomain: ENV.FIREBASE_AUTH_DOMAIN, projectId: ENV.FIREBASE_PROJECT_ID, storageBucket: ENV.FIREBASE_STORAGE_BUCKET, messagingSenderId: ENV.FIREBASE_MESSAGING_SENDER_ID, appId: ENV.FIREBASE_APP_ID });
-  const auth = a.getAuth(app); auth.languageCode = 'pt-BR';
-  const dbx = f.getFirestore(app);
-  let started = false;
-  a.onAuthStateChanged(auth, user => {
-    if (user) {
-      if (started) return; started = true;
-      const docRef = f.doc(dbx, 'users', user.uid, 'pjstudy', 'main');
-      // Adaptador com a mesma interface usada pelo app (doc.set / onSnapshot / collection().doc().set).
-      const ref = {
-        set: o => f.setDoc(docRef, o),
-        onSnapshot: (cb, err) => f.onSnapshot(docRef, s => cb({ exists: s.exists(), data: () => s.data() }), err),
-        collection: n => ({
-          doc: id => ({ set: o => f.setDoc(f.doc(docRef, n, id), o) }),
-          onSnapshot: (cb, err) => f.onSnapshot(f.collection(docRef, n), s => cb({ docs: s.docs.map(d => ({ data: () => d.data() })) }), err),
-        }),
-      };
-      window.PJ_AUTH = { uid: user.uid, name: user.displayName || '', email: user.email || '', photo: user.photoURL || '', ref, signOut: async () => { await a.signOut(auth); location.reload(); } };
-      start();
-    } else { started = false; render(); }
-  });
-
+// Neon Auth and Data API. All database access uses the authenticated user's JWT.
+const ENV=window.__ENV||{};
+const root=document.getElementById('auth-root');
+try{document.documentElement.setAttribute('data-theme',localStorage.getItem('pjsf_theme')||'dark')}catch{}
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const okEmail=v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+const msg=e=>e.status===401?'E-mail ou senha inválidos.':e.status===429?'Muitas tentativas. Aguarde.':'Não foi possível concluir. Tente novamente.';
+async function call(path,body){
+ const res=await fetch(ENV.NEON_AUTH_URL+path,{credentials:'include',method:body===undefined?'GET':'POST',headers:body===undefined?{}:{'Content-Type':'application/json'},body:body===undefined?undefined:JSON.stringify(body)});
+ if(!res.ok)throw Object.assign(new Error('Auth '+res.status),{status:res.status});
+ return res.json();
+}
+async function main(){
+ root.hidden=false;
+ if(!ENV.NEON_AUTH_URL||!ENV.NEON_DATA_API_URL){root.textContent='Serviço de login não configurado.';return;}
+ let started=false;
+ async function enter(){
+ const session=await call('/get-session');
+ const user=session?.user;
+ if(!user)throw new Error('Sessão indisponível. Confirme seu e-mail e entre novamente.');
+ if(started)return;
+ const uid=user.id;
+ async function data(query,body){
+ const jwt=await call('/token');
+ if(!jwt.token)throw new Error('Token indisponível');
+ const res=await fetch(ENV.NEON_DATA_API_URL+'/pj_study_progress'+query,{method:body?'POST':'GET',headers:{Authorization:'Bearer '+jwt.token,'Content-Type':'application/json',Prefer:'resolution=merge-duplicates,return=minimal'},body:body?JSON.stringify(body):undefined});
+ if(!res.ok)throw new Error('Data API '+res.status);
+ return body?undefined:res.json();
+ }
+ const filter='user_id=eq.'+encodeURIComponent(uid);
+ const save=(key,payload)=>data('?on_conflict=user_id,document_key',{user_id:uid,document_key:key,payload,updated_at:new Date().toISOString()});
+ function watch(query,transform,cb,err){let active=true,last;let running=false;async function poll(){if(!active||running)return;running=true;try{const rows=await data(query);const next=JSON.stringify(rows);if(active&&next!==last){last=next;cb(transform(rows));}}catch(e){if(active&&err)err(e);}finally{running=false;}}poll();const timer=setInterval(poll,10000);return()=>{active=false;clearInterval(timer);};}
+ const ref={set:o=>save('main',o),onSnapshot:(cb,err)=>watch('?'+filter+'&document_key=eq.main',rows=>({exists:!!rows.length,data:()=>rows[0]?.payload}),cb,err),collection:n=>({doc:id=>({set:o=>save(n+'/'+id,o)}),onSnapshot:(cb,err)=>watch('?'+filter+'&document_key=like.'+encodeURIComponent(n+'/*'),rows=>({docs:rows.map(d=>({data:()=>d.payload}))}),cb,err)})};
+ window.PJ_AUTH={uid,name:user.name||'',email:user.email||'',photo:user.image||'',ref,signOut:async()=>{await call('/sign-out',{});location.reload();}};
+ started=true;document.body.classList.remove('gated');root.hidden=true;window.PJ_START();
+ }
   function render() {
     root.hidden = false; document.body.classList.add('gated');
-    let mode = 'in';
+    let mode = new URLSearchParams(location.search).has('token') ? 'reset' : 'in';
     const draw = (note) => {
-      const forgot = mode === 'forgot';
+      const reset = mode === 'reset'; const forgot = mode === 'forgot';
       root.innerHTML = `<div class="au">
-        <div><span class="brand-l">PJ STUDY FLOW</span><h1 style="margin-top:14px">${forgot ? 'Recuperar senha' : mode === 'up' ? 'Criar conta' : 'Entrar'}</h1>
+        <div><span class="brand-l">PJ STUDY FLOW</span><h1 style="margin-top:14px">${reset ? 'Nova senha' : forgot ? 'Recuperar senha' : mode === 'up' ? 'Criar conta' : 'Entrar'}</h1>
         <p class="sub">${forgot ? 'Enviaremos um link para você criar uma nova senha.' : 'Plataforma de estudos para o concurso do Banco do Brasil.'}</p></div>
         ${forgot ? '' : `<div class="tabs-a" role="tablist"><button role="tab" data-m="in" aria-selected="${mode === 'in'}">Entrar</button><button role="tab" data-m="up" aria-selected="${mode === 'up'}">Criar conta</button></div>`}
         <div id="au-note" role="status" aria-live="polite">${note || ''}</div>
@@ -72,7 +49,7 @@ async function main() {
           <label>E-mail<input name="email" type="email" autocomplete="email" inputmode="email" autocapitalize="none"><span class="fe"></span></label>
           ${forgot ? '' : `<label>Senha<span class="pw"><input name="pw" type="password" autocomplete="${mode === 'up' ? 'new-password' : 'current-password'}"><button type="button" data-eye aria-label="Mostrar senha">Mostrar</button></span><span class="fe"></span></label>`}
           ${mode === 'up' ? '<label>Confirmar senha<span class="pw"><input name="pw2" type="password" autocomplete="new-password"></span><span class="fe"></span></label>' : ''}
-          <button class="btn-a primary" type="submit">${forgot ? 'Enviar link' : mode === 'up' ? 'Criar conta' : 'Entrar'}</button>
+          <button class="btn-a primary" type="submit">${reset ? 'Salvar senha' : forgot ? 'Enviar link' : mode === 'up' ? 'Criar conta' : 'Entrar'}</button>
           ${mode === 'in' ? '<button type="button" class="link-a" data-m="forgot">Esqueci minha senha</button>' : ''}
           ${forgot ? '<button type="button" class="link-a" data-m="in">Voltar para o login</button>' : ''}
         </form>
@@ -90,26 +67,26 @@ async function main() {
         let bad = false;
         ['name', 'email', 'pw', 'pw2'].forEach(n => fe(n, ''));
         if (mode === 'up' && v('name').trim().split(/\s+/).filter(Boolean).length < 2) { fe('name', 'Informe nome e sobrenome.'); bad = true; }
-        if (!okEmail(v('email').trim())) { fe('email', 'Digite um e-mail válido.'); bad = true; }
-        if (!forgot && v('pw').length < 6) { fe('pw', 'A senha precisa ter pelo menos 6 caracteres.'); bad = true; }
+        if (!reset && !okEmail(v('email').trim())) { fe('email', 'Digite um e-mail válido.'); bad = true; }
+        if (!forgot && v('pw').length < 8) { fe('pw', 'A senha precisa ter pelo menos 8 caracteres.'); bad = true; }
         if (mode === 'up' && v('pw') !== v('pw2')) { fe('pw2', 'As senhas não são iguais.'); bad = true; }
         if (bad) return;
         busy(true, btn);
         try {
-          const email = v('email').trim();
+          const email = v('email').trim(); if(reset){ await call('/reset-password',{newPassword:v('pw'),token:new URLSearchParams(location.search).get('token')}); history.replaceState(null,'',location.pathname); mode='in'; draw('<div class="msg ok">Senha atualizada.</div>'); return; }
           if (forgot) {
-            try { await a.sendPasswordResetEmail(auth, email); } catch (e) { if (e.code && e.code !== 'auth/user-not-found') throw e; }
+            await call('/request-password-reset',{email,redirectTo:location.origin+location.pathname});
             busy(false, btn); mode = 'in'; draw('<div class="msg ok">Se existir uma conta com esse e-mail, enviamos o link de redefinição. Confira também o spam.</div>'); return;
           }
-          if (mode === 'up') { const c = await a.createUserWithEmailAndPassword(auth, email, v('pw')); await a.updateProfile(c.user, { displayName: v('name').trim() }); }
-          else await a.signInWithEmailAndPassword(auth, email, v('pw'));
+          if (mode === 'up') await call('/sign-up/email',{email,password:v('pw'),name:v('name').trim()}); else await call('/sign-in/email',{email,password:v('pw')}); await enter();
           // onAuthStateChanged inicia o app
         } catch (e) { busy(false, btn); err(msg(e)); }
       };
       const g = q('#gbtn');
-      if (g) g.onclick = async () => { busy(true, g); try { await a.signInWithPopup(auth, new a.GoogleAuthProvider()); } catch (e) { busy(false, g); if (e.code !== 'auth/popup-closed-by-user' && e.code !== 'auth/cancelled-popup-request') err(msg(e)); } };
+      if (g) g.onclick = async () => { busy(true, g); try { const result=await call('/sign-in/social',{provider:'google',callbackURL:location.origin+location.pathname}); if(result.url) location.assign(result.url); else await enter(); } catch (e) { busy(false, g); if (e.code !== 'auth/popup-closed-by-user' && e.code !== 'auth/cancelled-popup-request') err(msg(e)); } };
     };
     draw();
   }
+ if(new URLSearchParams(location.search).has('token'))render();else try{await enter()}catch{render()}
 }
 main();
